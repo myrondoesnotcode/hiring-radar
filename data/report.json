@@ -1,15 +1,15 @@
 {
  "totals": {
-  "date": "2026-12-05",
-  "companies": 86,
-  "jobs": 6021,
-  "israel": 1030,
-  "israel_new30": 315,
-  "ai_israel": 164,
+  "date": "2026-12-06",
+  "companies": 85,
+  "jobs": 4000,
+  "israel": 1011,
+  "israel_new30": 306,
+  "ai_israel": 161,
   "cities": [
    [
     "Tel Aviv",
-    674
+    667
    ],
    [
     "Israel (other)",
@@ -17,57 +17,57 @@
    ],
    [
     "Jerusalem",
-    62
+    58
    ],
    [
     "Ramat Gan",
-    49
+    46
    ],
    [
     "Haifa",
-    33
+    29
    ],
    [
     "Herzliya",
-    28
+    27
    ],
    [
     "Petah Tikva",
-    23
+    22
    ],
    [
     "Ra'anana",
-    13
+    14
    ]
   ],
   "teams": [
    [
     "Engineering",
-    137
+    138
    ],
    [
     "R&D",
-    100
+    98
    ],
    [
     "Other",
-    92
+    90
    ],
    [
     "Product",
-    54
+    52
    ],
    [
     "Algorithms",
-    39
+    40
    ],
    [
     "Marketing",
-    33
+    32
    ],
    [
     "Finance",
-    29
+    30
    ],
    [
     "Hardware",
@@ -75,17 +75,18 @@
    ],
    [
     "Software",
-    27
+    25
    ],
    [
     "IT",
-    18
+    17
    ]
   ],
-  "us_pay_roles": 332,
+  "us_pay_roles": 333,
   "has_previous": true,
-  "previous_date": "2026-12-04",
+  "previous_date": "2026-12-05",
   "failed": [
+   "NVIDIA",
    "Tavily"
   ]
  },
@@ -93,18 +94,18 @@
   {
    "name": "Mobileye",
    "ats": "lever",
-   "jobs": 176,
-   "israel": 150,
+   "jobs": 162,
+   "israel": 137,
    "israel_share": 0.85,
-   "new30": 46,
-   "israel_new30": 41,
-   "ai": 27,
-   "ai_israel": 27,
-   "ai_share_israel": 0.18,
+   "new30": 40,
+   "israel_new30": 35,
+   "ai": 26,
+   "ai_israel": 26,
+   "ai_share_israel": 0.19,
    "teams_israel": [
     [
      "Algorithms",
-     38
+     39
     ],
     [
      "Hardware",
@@ -112,7 +113,7 @@
     ],
     [
      "Software",
-     26
+     24
     ],
     [
      "Project / Program Management",
@@ -129,29 +130,29 @@
      8
     ],
     [
-     "IT",
-     6
+     "Hardware",
+     4
     ]
    ],
    "cities": [
     [
      "Jerusalem",
-     62
+     58
     ],
     [
      "Ramat Gan",
-     38
+     35
     ],
     [
      "Haifa",
-     24
+     20
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 1,
-   "closed": 0,
+   "opened": 2,
+   "closed": 16,
    "latest_israel": [
     {
      "title": "AV Project Validation Engineer",
@@ -168,13 +169,6 @@
      "url": "https://jobs.eu.lever.co/mobileye/e91cf083-32b9-4cfa-8573-2dcbf698cb55"
     },
     {
-     "title": "Control Algorithms Engineer",
-     "location": "Ramat Gan, Israel",
-     "dept": "Algorithms",
-     "published": "2026-12-02",
-     "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd"
-    },
-    {
      "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
      "location": "Jerusalem, Israel",
      "dept": "Algorithms",
@@ -187,20 +181,6 @@
      "dept": "Algorithms",
      "published": "2026-12-02",
      "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974"
-    },
-    {
-     "title": "IT Procurement and Budget Coordinator",
-     "location": "Jerusalem, Israel",
-     "dept": "IT",
-     "published": "2026-12-02",
-     "url": "https://jobs.eu.lever.co/mobileye/a72f52ff-0e16-48dc-893b-a45e62c4a443"
-    },
-    {
-     "title": "IT Procurement and Budget Coordinator",
-     "location": "Tel-Aviv, Israel",
-     "dept": "IT",
-     "published": "2026-12-02",
-     "url": "https://jobs.eu.lever.co/mobileye/ead24f46-ca30-46ff-bd04-2f19489cd7fd"
     },
     {
      "title": "Linux System Administrator",
@@ -224,25 +204,25 @@
      "url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649"
     },
     {
-     "title": "Talent Sourcer",
-     "location": "Haifa, Israel",
-     "dept": "Recruitment",
-     "published": "2026-12-02",
-     "url": "https://jobs.eu.lever.co/mobileye/41982764-a50f-4bf3-8edf-b4c97b989f42"
-    },
-    {
-     "title": "Talent Sourcer",
-     "location": "Petah Tikva, Israel",
-     "dept": "Recruitment",
-     "published": "2026-12-02",
-     "url": "https://jobs.eu.lever.co/mobileye/6eee8461-c4ee-4bef-bdba-d5126a7241d6"
-    },
-    {
      "title": "Senior Deep Learning Algorithm Engineer \u2013 Sensing Group",
      "location": "Jerusalem, Israel",
      "dept": "Algorithms",
      "published": "2026-12-01",
      "url": "https://jobs.eu.lever.co/mobileye/ae850c97-bb95-431d-ad86-591855ac5f63"
+    },
+    {
+     "title": "Deep Learning Algorithm Team Lead - Object Perception",
+     "location": "Ramat Gan, Israel",
+     "dept": "Algorithms",
+     "published": "2026-11-30",
+     "url": "https://jobs.eu.lever.co/mobileye/321986fe-7c0c-4373-a33c-5c487cf4ed35"
+    },
+    {
+     "title": "Deep Learning Algorithm Team Lead - Object Perception",
+     "location": "Jerusalem, Israel",
+     "dept": "Algorithms",
+     "published": "2026-11-30",
+     "url": "https://jobs.eu.lever.co/mobileye/7549de64-64d6-4c80-bdd2-01a6dc8f67f0"
     },
     {
      "title": "Experienced Data Project Manager",
@@ -327,13 +307,6 @@
      "dept": "Algorithms",
      "published": "2026-11-22",
      "url": "https://jobs.eu.lever.co/mobileye/7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a"
-    },
-    {
-     "title": "IT Support Specialist",
-     "location": "Ramat Gan, Israel",
-     "dept": "IT",
-     "published": "2026-11-19",
-     "url": "https://jobs.eu.lever.co/mobileye/d32309a5-c166-4289-ba2b-1a23c07f1b9c"
     },
     {
      "title": "Technical Product Manager - AI & Algorithms",
@@ -441,32 +414,11 @@
      "url": "https://jobs.eu.lever.co/mobileye/32b2bae5-bb30-49fa-b7df-41387fcdc5c9"
     },
     {
-     "title": "AI Implementer",
-     "location": "Jerusalem, Israel",
-     "dept": "System Engineering",
-     "published": "2026-11-04",
-     "url": "https://jobs.eu.lever.co/mobileye/b1abd9a9-39f4-466b-b14b-f16013202861"
-    },
-    {
-     "title": "AI Implementer",
-     "location": "Ramat Gan, Israel",
-     "dept": "System Engineering",
-     "published": "2026-11-04",
-     "url": "https://jobs.eu.lever.co/mobileye/e190d4bb-4ef0-4aaa-ab44-b55858a29d14"
-    },
-    {
      "title": "Experienced Technical Project Manager",
      "location": "Petah Tikva, Israel",
      "dept": "System Engineering",
      "published": "2026-11-04",
      "url": "https://jobs.eu.lever.co/mobileye/a7d5dc9d-6f9f-4572-8932-71f57cc6c7db"
-    },
-    {
-     "title": "Senior Mechanical Engineer",
-     "location": "Jerusalem, Israel",
-     "dept": "Hardware",
-     "published": "2026-11-04",
-     "url": "https://jobs.eu.lever.co/mobileye/0dc494b2-3b63-49f6-8270-6471ee0627c0"
     },
     {
      "title": "Integration and Validation Architect",
@@ -502,51 +454,107 @@
      "dept": "Algorithms",
      "published": "2026-10-25",
      "url": "https://jobs.eu.lever.co/mobileye/5f2f6179-1784-48cc-bd30-4571ea29aba9"
+    },
+    {
+     "title": "Compute HW Platform Manager",
+     "location": "Ramat Gan, Israel",
+     "dept": "Hardware",
+     "published": "2026-10-22",
+     "url": "https://jobs.eu.lever.co/mobileye/3846fe0f-fb31-4502-ab36-bcf7d404f973"
+    },
+    {
+     "title": "Senior AI Algorithm Engineer - Vision Localization Group",
+     "location": "Ramat Gan, Israel",
+     "dept": "Algorithms",
+     "published": "2026-10-22",
+     "url": "https://jobs.eu.lever.co/mobileye/963a696d-bd85-445a-9481-f6ba1812b310"
+    },
+    {
+     "title": "Data Science Product Lead - Algorithms Division",
+     "location": "Ramat Gan, Israel",
+     "dept": "Data & Analytics",
+     "published": "2026-10-21",
+     "url": "https://jobs.eu.lever.co/mobileye/e0c886ae-e178-4c78-b59c-4a20a70a1048"
+    },
+    {
+     "title": "SOC Analyst (Student position)",
+     "location": "Jerusalem, Israel",
+     "dept": "IT",
+     "published": "2026-10-20",
+     "url": "https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c"
+    },
+    {
+     "title": "Senior Hardware Engineer \u2013 Signal Integrity",
+     "location": "Ramat Gan, Israel",
+     "dept": "Hardware",
+     "published": "2026-10-19",
+     "url": "https://jobs.eu.lever.co/mobileye/d623a866-9435-4b6d-aab8-17b835a64509"
+    },
+    {
+     "title": "Production Software Engineer for Algo Objects",
+     "location": "Jerusalem, Israel",
+     "dept": "Software",
+     "published": "2026-10-18",
+     "url": "https://jobs.eu.lever.co/mobileye/b571e504-4e18-4de1-a12f-eaac1392bf8f"
+    },
+    {
+     "title": "AI Algorithm Engineer - Vision Localization Group",
+     "location": "Jerusalem, Israel",
+     "dept": "Algorithms",
+     "published": "2026-10-14",
+     "url": "https://jobs.eu.lever.co/mobileye/0786ba33-80e3-4c34-a25f-44b4c5d49723"
     }
    ],
    "hooks": [
-    "Mobileye posted 41 new roles in Israel in the last 30 days",
-    "27 of Mobileye's 150 Israel roles are AI/ML",
+    "Mobileye posted 35 new roles in Israel in the last 30 days",
+    "26 of Mobileye's 137 Israel roles are AI/ML",
     "Biggest new push: Algorithms (9 roles posted this month)",
     "85% of open roles are in Israel",
-    "1 roles opened, 0 closed since last snapshot"
+    "2 roles opened, 16 closed since last snapshot"
    ]
   },
   {
    "name": "Check Point",
    "ats": "smartrecruiters",
    "jobs": 229,
-   "israel": 44,
-   "israel_share": 0.19,
-   "new30": 133,
-   "israel_new30": 28,
+   "israel": 45,
+   "israel_share": 0.2,
+   "new30": 128,
+   "israel_new30": 27,
    "ai": 15,
    "ai_israel": 8,
    "ai_share_israel": 0.18,
    "teams_israel": [
     [
      "Other",
-     44
+     45
     ]
    ],
    "new_teams": [
     [
      "Other",
-     133
+     128
     ]
    ],
    "cities": [
     [
      "Tel Aviv",
-     44
+     45
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 12,
-   "closed": 13,
+   "opened": 1,
+   "closed": 1,
    "latest_israel": [
+    {
+     "title": "Cyber Threat Intelligence Analyst",
+     "location": "Tel Aviv-Yafo, il",
+     "dept": "",
+     "published": "2026-12-06",
+     "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000165538089"
+    },
     {
      "title": "Credit & Collection Team Lead",
      "location": "Tel Aviv-Yafo, il",
@@ -857,46 +865,46 @@
     }
    ],
    "hooks": [
-    "Check Point posted 28 new roles in Israel in the last 30 days",
-    "8 of Check Point's 44 Israel roles are AI/ML",
-    "Biggest new push: Other (133 roles posted this month)",
-    "12 roles opened, 13 closed since last snapshot"
+    "Check Point posted 27 new roles in Israel in the last 30 days",
+    "8 of Check Point's 45 Israel roles are AI/ML",
+    "Biggest new push: Other (128 roles posted this month)",
+    "1 roles opened, 1 closed since last snapshot"
    ]
   },
   {
    "name": "Wix",
    "ats": "smartrecruiters",
-   "jobs": 98,
-   "israel": 42,
-   "israel_share": 0.43,
-   "new30": 57,
-   "israel_new30": 23,
-   "ai": 8,
-   "ai_israel": 6,
-   "ai_share_israel": 0.14,
+   "jobs": 95,
+   "israel": 39,
+   "israel_share": 0.41,
+   "new30": 54,
+   "israel_new30": 21,
+   "ai": 7,
+   "ai_israel": 5,
+   "ai_share_israel": 0.13,
    "teams_israel": [
     [
      "Other",
-     42
+     39
     ]
    ],
    "new_teams": [
     [
      "Other",
-     57
+     54
     ]
    ],
    "cities": [
     [
      "Tel Aviv",
-     42
+     39
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 1,
-   "closed": 2,
+   "closed": 4,
    "latest_israel": [
     {
      "title": "Data Engineer - Premium Services",
@@ -946,13 +954,6 @@
      "dept": "",
      "published": "2026-12-01",
      "url": "https://jobs.smartrecruiters.com/Wix2/744000164491136"
-    },
-    {
-     "title": "Social Media Specialist AI, Tech & Brand \u2013 Student",
-     "location": "Tel Aviv, il",
-     "dept": "",
-     "published": "2026-11-28",
-     "url": "https://jobs.smartrecruiters.com/Wix2/744000164124159"
     },
     {
      "title": "Infra Security Architect",
@@ -1046,13 +1047,6 @@
      "url": "https://jobs.smartrecruiters.com/Wix2/744000161860850"
     },
     {
-     "title": "FP&A analyst",
-     "location": "Tel Aviv, il",
-     "dept": "",
-     "published": "2026-11-12",
-     "url": "https://jobs.smartrecruiters.com/Wix2/744000161298399"
-    },
-    {
      "title": "Senior AI Engineer - Marketing AI Transformation",
      "location": "Tel Aviv, il",
      "dept": "",
@@ -1144,13 +1138,6 @@
      "url": "https://jobs.smartrecruiters.com/Wix2/744000155273100"
     },
     {
-     "title": "DevOps Engineer - Base44",
-     "location": "Tel Aviv, il",
-     "dept": "",
-     "published": "2026-10-01",
-     "url": "https://jobs.smartrecruiters.com/Wix2/744000152930574"
-    },
-    {
      "title": "AI Marketing Builder - Base44",
      "location": "Tel Aviv, il",
      "dept": "",
@@ -1194,23 +1181,23 @@
     }
    ],
    "hooks": [
-    "Wix posted 23 new roles in Israel in the last 30 days",
-    "6 of Wix's 42 Israel roles are AI/ML",
-    "Biggest new push: Other (57 roles posted this month)",
-    "1 roles opened, 2 closed since last snapshot"
+    "Wix posted 21 new roles in Israel in the last 30 days",
+    "5 of Wix's 39 Israel roles are AI/ML",
+    "Biggest new push: Other (54 roles posted this month)",
+    "1 roles opened, 4 closed since last snapshot"
    ]
   },
   {
    "name": "Cato Networks",
    "ats": "greenhouse",
-   "jobs": 121,
-   "israel": 43,
-   "israel_share": 0.36,
+   "jobs": 120,
+   "israel": 42,
+   "israel_share": 0.35,
    "new30": 45,
    "israel_new30": 15,
    "ai": 9,
    "ai_israel": 7,
-   "ai_share_israel": 0.16,
+   "ai_share_israel": 0.17,
    "teams_israel": [
     [
      "Engineering - SSE",
@@ -1246,14 +1233,14 @@
    "cities": [
     [
      "Tel Aviv",
-     43
+     42
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 2,
-   "closed": 2,
+   "opened": 0,
+   "closed": 1,
    "latest_israel": [
     {
      "title": "Senior Software Engineer - Data Security Platform",
@@ -1387,13 +1374,6 @@
      "dept": "Sales - Sales Operations",
      "published": "2026-10-29",
      "url": "https://www.catonetworks.com/careers/careers-post/5015580101?gh_jid=5015580101"
-    },
-    {
-     "title": "Product Manager \u2013 Network Backbone & Platform",
-     "location": "Tel Aviv District, Israel",
-     "dept": "Product",
-     "published": "2026-10-13",
-     "url": "https://www.catonetworks.com/careers/careers-post/4996949101?gh_jid=4996949101"
     },
     {
      "title": "Product Manager - Data Security",
@@ -1559,22 +1539,21 @@
    ],
    "hooks": [
     "Cato Networks posted 15 new roles in Israel in the last 30 days",
-    "7 of Cato Networks's 43 Israel roles are AI/ML",
-    "Biggest new push: Engineering - SSE (4 roles posted this month)",
-    "2 roles opened, 2 closed since last snapshot"
+    "7 of Cato Networks's 42 Israel roles are AI/ML",
+    "Biggest new push: Engineering - SSE (4 roles posted this month)"
    ]
   },
   {
    "name": "Payoneer",
    "ats": "greenhouse",
-   "jobs": 102,
-   "israel": 25,
-   "israel_share": 0.25,
+   "jobs": 101,
+   "israel": 24,
+   "israel_share": 0.24,
    "new30": 34,
    "israel_new30": 12,
    "ai": 9,
    "ai_israel": 6,
-   "ai_share_israel": 0.24,
+   "ai_share_israel": 0.25,
    "teams_israel": [
     [
      "Product Compliance",
@@ -1610,7 +1589,7 @@
    "cities": [
     [
      "Tel Aviv",
-     25
+     24
     ]
    ],
    "us_pay_roles": 4,
@@ -1621,22 +1600,22 @@
     "min": 220000,
     "max": 320000
    },
-   "opened": 3,
-   "closed": 0,
+   "opened": 1,
+   "closed": 2,
    "latest_israel": [
+    {
+     "title": "Principal Software Engineer",
+     "location": "Herzliya, Tel Aviv District, Israel",
+     "dept": "Core Platforms & Data",
+     "published": "2026-12-06",
+     "url": "https://www.payoneer.com/careers/position/8438298/?gh_jid=8438298"
+    },
     {
      "title": "Senior Corporate FP&A",
      "location": "Herzliya, Tel Aviv District, Israel",
      "dept": "FP&A",
      "published": "2026-12-03",
      "url": "https://www.payoneer.com/careers/position/8429121/?gh_jid=8429121"
-    },
-    {
-     "title": "Senior Product Analyst",
-     "location": "Herzliya, Tel Aviv District, Israel",
-     "dept": "Core Platforms & Data",
-     "published": "2026-12-03",
-     "url": "https://www.payoneer.com/careers/position/8433340/?gh_jid=8433340"
     },
     {
      "title": "AI-Native Pod Leader \u2014 Payoneer R&D",
@@ -1751,13 +1730,6 @@
      "url": "https://www.payoneer.com/careers/position/8211169/?gh_jid=8211169"
     },
     {
-     "title": "Reconciliation Infrastructure Associate",
-     "location": "Herzliya, Tel Aviv District, Israel",
-     "dept": "Reconciliation",
-     "published": "2026-09-29",
-     "url": "https://www.payoneer.com/careers/position/8208199/?gh_jid=8208199"
-    },
-    {
      "title": "Salesforce Engineer",
      "location": "Herzliya, Tel Aviv District, Israel",
      "dept": "Product Compliance",
@@ -1802,10 +1774,10 @@
    ],
    "hooks": [
     "Payoneer posted 12 new roles in Israel in the last 30 days",
-    "6 of Payoneer's 25 Israel roles are AI/ML",
+    "6 of Payoneer's 24 Israel roles are AI/ML",
     "Biggest new push: Product Compliance (5 roles posted this month)",
     "Top US pay posted: Head of Product, PAYO Digital Bank - Stablecoin in Remote, US, $220,000-$320,000 base",
-    "3 roles opened, 0 closed since last snapshot"
+    "1 roles opened, 2 closed since last snapshot"
    ]
   },
   {
@@ -1814,7 +1786,7 @@
    "jobs": 47,
    "israel": 22,
    "israel_share": 0.47,
-   "new30": 22,
+   "new30": 21,
    "israel_new30": 11,
    "ai": 6,
    "ai_israel": 5,
@@ -1840,7 +1812,7 @@
    "new_teams": [
     [
      "Sales",
-     10
+     9
     ],
     [
      "Research",
@@ -1861,7 +1833,7 @@
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 1,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Data Scientist",
@@ -2021,24 +1993,24 @@
    "hooks": [
     "Riskified posted 11 new roles in Israel in the last 30 days",
     "5 of Riskified's 22 Israel roles are AI/ML",
-    "Biggest new push: Sales (10 roles posted this month)"
+    "Biggest new push: Sales (9 roles posted this month)"
    ]
   },
   {
    "name": "Claroty",
    "ats": "comeet",
-   "jobs": 43,
-   "israel": 16,
-   "israel_share": 0.37,
+   "jobs": 42,
+   "israel": 15,
+   "israel_share": 0.36,
    "new30": 29,
    "israel_new30": 11,
    "ai": 1,
    "ai_israel": 1,
-   "ai_share_israel": 0.06,
+   "ai_share_israel": 0.07,
    "teams_israel": [
     [
      "Software Engineering",
-     6
+     5
     ],
     [
      "IT",
@@ -2070,14 +2042,14 @@
    "cities": [
     [
      "Israel (other)",
-     16
+     15
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 0,
+   "closed": 1,
    "latest_israel": [
     {
      "title": "Program Manager",
@@ -2119,7 +2091,7 @@
      "location": "Israel",
      "dept": "Devops",
      "published": "2026-11-19",
-     "url": "https://claroty.com/open-positions/D5.076?t=1796291984378"
+     "url": "https://claroty.com/open-positions/D5.076"
     },
     {
      "title": "Tech Lead Software Engineer",
@@ -2171,13 +2143,6 @@
      "url": "https://claroty.com/open-positions/0A.374"
     },
     {
-     "title": "Data Platform Engineer",
-     "location": "Israel",
-     "dept": "Software Engineering",
-     "published": "",
-     "url": "https://claroty.com/open-positions/CA.471"
-    },
-    {
      "title": "Security Data Analyst",
      "location": "Israel",
      "dept": "Data",
@@ -2189,7 +2154,7 @@
      "location": "Israel",
      "dept": "IT",
      "published": "",
-     "url": "https://claroty.com/open-positions/E0.E67"
+     "url": "https://claroty.com/open-positions/E0.E67?t=1796219193657"
     }
    ],
    "hooks": [
@@ -2199,18 +2164,22 @@
   {
    "name": "JFrog",
    "ats": "greenhouse",
-   "jobs": 85,
-   "israel": 25,
-   "israel_share": 0.29,
-   "new30": 27,
+   "jobs": 87,
+   "israel": 27,
+   "israel_share": 0.31,
+   "new30": 26,
    "israel_new30": 10,
    "ai": 4,
    "ai_israel": 3,
-   "ai_share_israel": 0.12,
+   "ai_share_israel": 0.11,
    "teams_israel": [
     [
      "R&D",
      6
+    ],
+    [
+     "HR",
+     4
     ],
     [
      "Finance",
@@ -2218,10 +2187,6 @@
     ],
     [
      "Product",
-     3
-    ],
-    [
-     "HR",
      3
     ]
    ],
@@ -2242,14 +2207,18 @@
    "cities": [
     [
      "Tel Aviv",
-     25
+     26
+    ],
+    [
+     "Israel (other)",
+     1
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 1,
-   "closed": 2,
+   "opened": 2,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Director of Product Management - Business Applications",
@@ -2292,6 +2261,13 @@
      "dept": "Marketing",
      "published": "2026-11-25",
      "url": "https://join.jfrog.com/job/?job=8416860&gh_jid=8416860"
+    },
+    {
+     "title": "Senior Talent Acquisition Partner",
+     "location": "Israel",
+     "dept": "HR",
+     "published": "2026-11-25",
+     "url": "https://join.jfrog.com/job/?job=8401762&gh_jid=8401762"
     },
     {
      "title": "Senior HRBP",
@@ -2348,6 +2324,13 @@
      "dept": "Finance",
      "published": "2026-10-28",
      "url": "https://join.jfrog.com/job/?job=8312052&gh_jid=8312052"
+    },
+    {
+     "title": "QA Engineer, Salesforce",
+     "location": "Tel Aviv, Israel",
+     "dept": "IT",
+     "published": "2026-10-21",
+     "url": "https://join.jfrog.com/job/?job=8302975&gh_jid=8302975"
     },
     {
      "title": "Developer Support Engineer - Netanya",
@@ -2429,26 +2412,26 @@
    ],
    "hooks": [
     "JFrog posted 10 new roles in Israel in the last 30 days",
-    "3 of JFrog's 25 Israel roles are AI/ML",
+    "3 of JFrog's 27 Israel roles are AI/ML",
     "Biggest new push: Marketing (7 roles posted this month)",
-    "1 roles opened, 2 closed since last snapshot"
+    "2 roles opened, 0 closed since last snapshot"
    ]
   },
   {
    "name": "NICE",
    "ats": "greenhouse",
-   "jobs": 139,
-   "israel": 13,
-   "israel_share": 0.09,
-   "new30": 81,
-   "israel_new30": 9,
+   "jobs": 140,
+   "israel": 14,
+   "israel_share": 0.1,
+   "new30": 82,
+   "israel_new30": 10,
    "ai": 17,
    "ai_israel": 2,
-   "ai_share_israel": 0.15,
+   "ai_share_israel": 0.14,
    "teams_israel": [
     [
      "CX - R&D Engineering",
-     5
+     6
     ],
     [
      "Corp Services - Corporate Finance",
@@ -2465,11 +2448,11 @@
    ],
    "new_teams": [
     [
-     "CX - Platform Operations",
-     9
+     "CX - R&D Engineering",
+     10
     ],
     [
-     "CX - R&D Engineering",
+     "CX - Platform Operations",
      9
     ],
     [
@@ -2480,14 +2463,14 @@
    "cities": [
     [
      "Ra'anana",
-     13
+     14
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 7,
-   "closed": 3,
+   "opened": 1,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Senior Data Scientist",
@@ -2523,6 +2506,13 @@
      "dept": "Corp Services - Corporate Finance",
      "published": "2026-11-26",
      "url": "https://boards.eu.greenhouse.io/nice/jobs/5044893101?gh_jid=5044893101"
+    },
+    {
+     "title": "Engineering Group Lead",
+     "location": "Israel - Raanana",
+     "dept": "CX - R&D Engineering",
+     "published": "2026-11-25",
+     "url": "https://boards.eu.greenhouse.io/nice/jobs/5044085101?gh_jid=5044085101"
     },
     {
      "title": "Senior Product Manager",
@@ -2582,9 +2572,9 @@
     }
    ],
    "hooks": [
-    "NICE posted 9 new roles in Israel in the last 30 days",
-    "Biggest new push: CX - Platform Operations (9 roles posted this month)",
-    "7 roles opened, 3 closed since last snapshot"
+    "NICE posted 10 new roles in Israel in the last 30 days",
+    "Biggest new push: CX - R&D Engineering (10 roles posted this month)",
+    "1 roles opened, 0 closed since last snapshot"
    ]
   },
   {
@@ -2787,22 +2777,22 @@
   {
    "name": "SentinelOne",
    "ats": "greenhouse",
-   "jobs": 228,
-   "israel": 19,
+   "jobs": 227,
+   "israel": 18,
    "israel_share": 0.08,
-   "new30": 77,
+   "new30": 75,
    "israel_new30": 8,
    "ai": 25,
    "ai_israel": 7,
-   "ai_share_israel": 0.37,
+   "ai_share_israel": 0.39,
    "teams_israel": [
-    [
-     "20100 Prompt Product and R&D",
-     6
-    ],
     [
      "25000 Detection Engineering",
      6
+    ],
+    [
+     "20100 Prompt Product and R&D",
+     5
     ],
     [
      "26000 Runtime Protection",
@@ -2834,19 +2824,19 @@
     ],
     [
      "Tel Aviv",
-     9
+     8
     ]
    ],
    "us_pay_roles": 70,
    "us_pay_median_mid": 185500,
    "top_paid": {
     "title": "Enterprise Account Executive",
-    "location": "Maryland",
+    "location": "Florida",
     "min": 248000,
     "max": 341000
    },
-   "opened": 4,
-   "closed": 9,
+   "opened": 0,
+   "closed": 1,
    "latest_israel": [
     {
      "title": "Staff Product Manager -  Prompt Security",
@@ -2919,13 +2909,6 @@
      "url": "https://www.sentinelone.com/jobs/?gh_jid=8038775003"
     },
     {
-     "title": "Senior Software Engineer in Test, Prompt",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "20100 Prompt Product and R&D",
-     "published": "2026-10-26",
-     "url": "https://www.sentinelone.com/jobs/?gh_jid=8038687003"
-    },
-    {
      "title": "Staff Software Engineer, Exposure Management",
      "location": "Israel",
      "dept": "21000 Exposures Management",
@@ -2984,10 +2967,9 @@
    ],
    "hooks": [
     "SentinelOne posted 8 new roles in Israel in the last 30 days",
-    "7 of SentinelOne's 19 Israel roles are AI/ML",
+    "7 of SentinelOne's 18 Israel roles are AI/ML",
     "Biggest new push: 12500 Professional Services (18 roles posted this month)",
-    "Top US pay posted: Enterprise Account Executive in Maryland, $248,000-$341,000 base",
-    "4 roles opened, 9 closed since last snapshot"
+    "Top US pay posted: Enterprise Account Executive in Florida, $248,000-$341,000 base"
    ]
   },
   {
@@ -2996,7 +2978,7 @@
    "jobs": 179,
    "israel": 18,
    "israel_share": 0.1,
-   "new30": 35,
+   "new30": 33,
    "israel_new30": 8,
    "ai": 18,
    "ai_israel": 3,
@@ -3022,11 +3004,11 @@
    "new_teams": [
     [
      "Field Operations",
-     9
+     8
     ],
     [
      "Operations",
-     6
+     5
     ],
     [
      "Algorithm Research and Data Science",
@@ -3046,8 +3028,8 @@
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 1,
-   "closed": 3,
+   "opened": 0,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Senior Backend Engineer",
@@ -3179,260 +3161,7 @@
    "hooks": [
     "Via posted 8 new roles in Israel in the last 30 days",
     "3 of Via's 18 Israel roles are AI/ML",
-    "Biggest new push: Field Operations (9 roles posted this month)",
-    "1 roles opened, 3 closed since last snapshot"
-   ]
-  },
-  {
-   "name": "Aidoc",
-   "ats": "greenhouse",
-   "jobs": 35,
-   "israel": 27,
-   "israel_share": 0.77,
-   "new30": 8,
-   "israel_new30": 7,
-   "ai": 9,
-   "ai_israel": 9,
-   "ai_share_israel": 0.33,
-   "teams_israel": [
-    [
-     "Engineering",
-     10
-    ],
-    [
-     "AI",
-     5
-    ],
-    [
-     "Delivery",
-     2
-    ],
-    [
-     "Marketing",
-     2
-    ]
-   ],
-   "new_teams": [
-    [
-     "Engineering",
-     3
-    ],
-    [
-     "Product",
-     2
-    ],
-    [
-     "Marketing",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     27
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 1,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Revenue Controller (ML Replacement)",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Finance",
-     "published": "2026-12-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5054836101"
-    },
-    {
-     "title": "Staff Security Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-11-18",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5041243101"
-    },
-    {
-     "title": "Senior AI Platform Product Manager",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Product",
-     "published": "2026-11-15",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5034843101"
-    },
-    {
-     "title": "Event and Field Marketing Manager",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Marketing",
-     "published": "2026-11-10",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5032301101"
-    },
-    {
-     "title": "Senior Application Security Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-11-10",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030918101"
-    },
-    {
-     "title": "Senior Cloud Security Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-11-10",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030916101"
-    },
-    {
-     "title": "Technical Support Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Delivery",
-     "published": "2026-11-05",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5028169101"
-    },
-    {
-     "title": "Director of Enterprise Portfolio Marketing",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Marketing",
-     "published": "2026-10-28",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5018967101"
-    },
-    {
-     "title": "AI Solution Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Delivery",
-     "published": "2026-10-22",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013115101"
-    },
-    {
-     "title": "Information Delivery & Visualization Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Operations",
-     "published": "2026-10-22",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013714101"
-    },
-    {
-     "title": "Engineering Team Lead",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-10-19",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5009493101"
-    },
-    {
-     "title": "Senior Quality Specialist",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Regulation and Legal",
-     "published": "2026-10-08",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5000297101"
-    },
-    {
-     "title": "AI Software Tech Lead, ML",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "AI",
-     "published": "2026-09-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965141101"
-    },
-    {
-     "title": "Director of IT Security",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "IT & IS",
-     "published": "2026-09-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965332101"
-    },
-    {
-     "title": "Strategic Product Analyst",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "CTO",
-     "published": "2026-08-16",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4952195101"
-    },
-    {
-     "title": "Director of GenAI Operations",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Operations",
-     "published": "2026-07-30",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
-    },
-    {
-     "title": "Backend Tech Lead",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-07-13",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4925761101"
-    },
-    {
-     "title": "SecOps Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-07-06",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920296101"
-    },
-    {
-     "title": "Senior Security Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-07-06",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920094101"
-    },
-    {
-     "title": "Senior Data Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "AI",
-     "published": "2026-06-21",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4904239101"
-    },
-    {
-     "title": "Senior DevOps Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-06-18",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4902462101"
-    },
-    {
-     "title": "Principal Engineer - AI First Development Lead",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "R&D",
-     "published": "2026-06-04",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4882428101"
-    },
-    {
-     "title": "AI Algorithm Tech Lead",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "AI",
-     "published": "2026-06-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876551101"
-    },
-    {
-     "title": "AI Software Team Lead, ML Platform",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "AI",
-     "published": "2026-06-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876590101"
-    },
-    {
-     "title": "AI Staff Software Engineer, ML Platform",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "AI",
-     "published": "2026-06-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876560101"
-    },
-    {
-     "title": "Senior Software Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-06-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864308101"
-    },
-    {
-     "title": "Staff Software Engineer",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "dept": "Engineering",
-     "published": "2026-06-01",
-     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864312101"
-    }
-   ],
-   "hooks": [
-    "Aidoc posted 7 new roles in Israel in the last 30 days",
-    "9 of Aidoc's 27 Israel roles are AI/ML",
-    "77% of open roles are in Israel",
-    "1 roles opened, 0 closed since last snapshot"
+    "Biggest new push: Field Operations (8 roles posted this month)"
    ]
   },
   {
@@ -3502,28 +3231,28 @@
      "location": "Israel",
      "dept": "R&D",
      "published": "2026-11-29",
-     "url": "https://corp.kaltura.com/careers/devops-applications-team-leader/2F.570/"
+     "url": "https://corp.kaltura.com/careers/devops-team-leader/2F.570/"
     },
     {
      "title": "Finance Operations Lead",
      "location": "Israel",
      "dept": "G&A",
      "published": "2026-11-24",
-     "url": "https://corp.kaltura.com/careers/finance-operations-lead/F7.370/"
+     "url": "https://corp.kaltura.com/careers/finance-operations-director/F7.370/"
     },
     {
      "title": "Video Editor & AI Video Creator",
      "location": "Israel",
      "dept": "Marketing",
      "published": "2026-11-15",
-     "url": "https://corp.kaltura.com/careers/video-editor-ai-video-creator/C4.57C/"
+     "url": "https://corp.kaltura.com/careers/video-editor-ai-video-creator/C4.57C/?_gl=1*1pyk8t4*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAt6_YBhA7EiwAeGntHGGlZayV9KdRNQgNoUU44uYZPYYYL6fMM0QcE2m-HwnDyXH1zDW8VRoCzs0QAvD_BwE&gbraid=0AAAAAD6n3pq0pcC8APfGbe_sR0hQ1BhfY"
     },
     {
      "title": "Learning & Employee Enablement Specialist",
      "location": "Israel",
      "dept": "G&A",
      "published": "2026-11-11",
-     "url": "https://corp.kaltura.com/careers/learning-employee-enablement-specialist/00.570/?t=1794882140078"
+     "url": "https://corp.kaltura.com/careers/learning-employee-enablement-specialist/00.570/"
     },
     {
      "title": "Senior Backend Engineer \u2013 AI Platform",
@@ -3630,9 +3359,261 @@
    ]
   },
   {
+   "name": "Aidoc",
+   "ats": "greenhouse",
+   "jobs": 35,
+   "israel": 27,
+   "israel_share": 0.77,
+   "new30": 7,
+   "israel_new30": 6,
+   "ai": 9,
+   "ai_israel": 9,
+   "ai_share_israel": 0.33,
+   "teams_israel": [
+    [
+     "Engineering",
+     10
+    ],
+    [
+     "AI",
+     5
+    ],
+    [
+     "Delivery",
+     2
+    ],
+    [
+     "Marketing",
+     2
+    ]
+   ],
+   "new_teams": [
+    [
+     "Engineering",
+     3
+    ],
+    [
+     "Product",
+     2
+    ],
+    [
+     "Marketing",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     27
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 1,
+   "closed": 1,
+   "latest_israel": [
+    {
+     "title": "Revenue Controller (ML Replacement)",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Finance",
+     "published": "2026-12-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5054836101"
+    },
+    {
+     "title": "Staff Security Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-11-18",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5041243101"
+    },
+    {
+     "title": "Senior AI Platform Product Manager",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Product",
+     "published": "2026-11-15",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5034843101"
+    },
+    {
+     "title": "Event and Field Marketing Manager",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Marketing",
+     "published": "2026-11-10",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5032301101"
+    },
+    {
+     "title": "Senior Application Security Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-11-10",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030918101"
+    },
+    {
+     "title": "Senior Cloud Security Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-11-10",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030916101"
+    },
+    {
+     "title": "Technical Support Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Delivery",
+     "published": "2026-11-05",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5028169101"
+    },
+    {
+     "title": "Director of Enterprise Portfolio Marketing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Marketing",
+     "published": "2026-10-28",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5018967101"
+    },
+    {
+     "title": "AI Solution Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Delivery",
+     "published": "2026-10-22",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013115101"
+    },
+    {
+     "title": "Information Delivery & Visualization Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Operations",
+     "published": "2026-10-22",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013714101"
+    },
+    {
+     "title": "Engineering Team Lead",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-10-19",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5009493101"
+    },
+    {
+     "title": "AI Software Tech Lead, ML",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "AI",
+     "published": "2026-09-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965141101"
+    },
+    {
+     "title": "Director of IT Security",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "IT & IS",
+     "published": "2026-09-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965332101"
+    },
+    {
+     "title": "Strategic Product Analyst",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "CTO",
+     "published": "2026-08-16",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4952195101"
+    },
+    {
+     "title": "Director of GenAI Operations",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Operations",
+     "published": "2026-07-30",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
+    },
+    {
+     "title": "Backend Tech Lead",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-07-13",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4925761101"
+    },
+    {
+     "title": "SecOps Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-07-06",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920296101"
+    },
+    {
+     "title": "Senior Security Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-07-06",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920094101"
+    },
+    {
+     "title": "Senior Data Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "AI",
+     "published": "2026-06-21",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4904239101"
+    },
+    {
+     "title": "Senior DevOps Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-06-18",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4902462101"
+    },
+    {
+     "title": "Principal Engineer - AI First Development Lead",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "R&D",
+     "published": "2026-06-04",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4882428101"
+    },
+    {
+     "title": "AI Algorithm Tech Lead",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "AI",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876551101"
+    },
+    {
+     "title": "AI Software Team Lead, ML Platform",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "AI",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876590101"
+    },
+    {
+     "title": "AI Staff Software Engineer, ML Platform",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "AI",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876560101"
+    },
+    {
+     "title": "Senior Product Analyst",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "CTO",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4868634101"
+    },
+    {
+     "title": "Senior Software Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864308101"
+    },
+    {
+     "title": "Staff Software Engineer",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "dept": "Engineering",
+     "published": "2026-06-01",
+     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864312101"
+    }
+   ],
+   "hooks": [
+    "Aidoc posted 6 new roles in Israel in the last 30 days",
+    "9 of Aidoc's 27 Israel roles are AI/ML",
+    "77% of open roles are in Israel",
+    "1 roles opened, 1 closed since last snapshot"
+   ]
+  },
+  {
    "name": "Upwind",
    "ats": "comeet",
-   "jobs": 92,
+   "jobs": 91,
    "israel": 25,
    "israel_share": 0.27,
    "new30": 18,
@@ -3682,7 +3663,7 @@
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 2,
+   "closed": 1,
    "latest_israel": [
     {
      "title": "Office Manager",
@@ -3696,7 +3677,7 @@
      "location": "Tel Aviv",
      "dept": "Legal",
      "published": "2026-11-15",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/80.574/legal-counsel/all"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/80.574/legal-counsel?Share"
     },
     {
      "title": "Mid Enterprise- Account Executive",
@@ -3752,7 +3733,7 @@
      "location": "Tel Aviv",
      "dept": "Security Operations",
      "published": "",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position"
     },
     {
      "title": "Cloud Security Researcher",
@@ -3787,7 +3768,7 @@
      "location": "Tel Aviv",
      "dept": "Marketing",
      "published": "",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-lead/all?t=1794995980325"
     },
     {
      "title": "Pre-Sales Engineer- TLV",
@@ -3801,14 +3782,14 @@
      "location": "Tel Aviv",
      "dept": "Product",
      "published": "",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/BA.04B/product-manager/all"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/BA.04B/product-manager/all#jobs?t=1791122463798"
     },
     {
      "title": "Product Marketing Manager",
      "location": "Tel Aviv",
      "dept": "Marketing",
      "published": "",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/6D.176/product-marketing-manager/all"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/6D.176/product-marketing-manager/all#brxe-rkmjgc"
     },
     {
      "title": "Research Software Engineer",
@@ -3850,7 +3831,7 @@
      "location": "Tel Aviv",
      "dept": "Technical Support",
      "published": "",
-     "url": "https://www.upwind.io/careers/co/tel-aviv/68.47E/technical-support-engineer/all#brxe-rkmjgc"
+     "url": "https://www.upwind.io/careers/co/tel-aviv/68.47E/technical-support-engineer/all"
     },
     {
      "title": "Threat Security Researcher",
@@ -3922,7 +3903,7 @@
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 1,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Frontend Developer",
@@ -4231,7 +4212,7 @@
    "jobs": 340,
    "israel": 34,
    "israel_share": 0.1,
-   "new30": 58,
+   "new30": 53,
    "israel_new30": 5,
    "ai": 56,
    "ai_israel": 8,
@@ -4257,7 +4238,7 @@
    "new_teams": [
     [
      "Product & Infrastructure",
-     18
+     17
     ],
     [
      "Infrastructure",
@@ -4286,8 +4267,8 @@
     "min": 300000,
     "max": 377000
    },
-   "opened": 3,
-   "closed": 4,
+   "opened": 0,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Operations Specialist - P2P",
@@ -4531,9 +4512,8 @@
    "hooks": [
     "Nebius posted 5 new roles in Israel in the last 30 days",
     "8 of Nebius's 34 Israel roles are AI/ML",
-    "Biggest new push: Product & Infrastructure (18 roles posted this month)",
-    "Top US pay posted: Head of Strategic Partnerships, Tavily in United States, $300,000-$377,000 base",
-    "3 roles opened, 4 closed since last snapshot"
+    "Biggest new push: Product & Infrastructure (17 roles posted this month)",
+    "Top US pay posted: Head of Strategic Partnerships, Tavily in United States, $300,000-$377,000 base"
    ]
   },
   {
@@ -4588,8 +4568,8 @@
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 1,
-   "closed": 1,
+   "opened": 0,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Full Stack Engineer - CTO Office",
@@ -4770,16 +4750,15 @@
    "hooks": [
     "Cyera posted 5 new roles in Israel in the last 30 days",
     "4 of Cyera's 25 Israel roles are AI/ML",
-    "Biggest new push: Sales (12 roles posted this month)",
-    "1 roles opened, 1 closed since last snapshot"
+    "Biggest new push: Sales (12 roles posted this month)"
    ]
   },
   {
    "name": "AppsFlyer",
    "ats": "greenhouse",
-   "jobs": 50,
-   "israel": 24,
-   "israel_share": 0.48,
+   "jobs": 49,
+   "israel": 23,
+   "israel_share": 0.47,
    "new30": 10,
    "israel_new30": 5,
    "ai": 1,
@@ -4820,7 +4799,7 @@
    "cities": [
     [
      "Herzliya",
-     24
+     23
     ]
    ],
    "us_pay_roles": 0,
@@ -4905,13 +4884,6 @@
      "dept": "Partner Development",
      "published": "2026-10-12",
      "url": "https://careers.appsflyer.com/jobs/position/8883285002?gh_jid=8883285002"
-    },
-    {
-     "title": "Data Analyst",
-     "location": "Herzliya",
-     "dept": "Analytics",
-     "published": "2026-10-11",
-     "url": "https://careers.appsflyer.com/jobs/position/8882917002?gh_jid=8882917002"
     },
     {
      "title": "IT Service Desk Team Leader",
@@ -5134,38 +5106,170 @@
    ]
   },
   {
-   "name": "Similarweb",
-   "ats": "greenhouse",
-   "jobs": 51,
-   "israel": 18,
-   "israel_share": 0.35,
-   "new30": 13,
-   "israel_new30": 4,
-   "ai": 6,
-   "ai_israel": 4,
-   "ai_share_israel": 0.22,
+   "name": "Lusha",
+   "ats": "comeet",
+   "jobs": 12,
+   "israel": 10,
+   "israel_share": 0.83,
+   "new30": 7,
+   "israel_new30": 5,
+   "ai": 0,
+   "ai_israel": 0,
+   "ai_share_israel": 0.0,
    "teams_israel": [
     [
      "R&D",
-     8
+     5
+    ],
+    [
+     "Sales",
+     2
+    ],
+    [
+     "Finance",
+     1
+    ],
+    [
+     "IT",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Sales",
+     2
+    ],
+    [
+     "R&D",
+     2
+    ],
+    [
+     "Legal",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     10
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 1,
+   "closed": 0,
+   "latest_israel": [
+    {
+     "title": "IT Manager",
+     "location": "Tel Aviv",
+     "dept": "IT",
+     "published": "2026-12-06",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/7A.575/it-manager/"
+    },
+    {
+     "title": "Senior Business Analyst",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "2026-11-19",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/37.57E/senior-business-analyst/"
+    },
+    {
+     "title": "BDR (Business Development Representative)",
+     "location": "Tel Aviv",
+     "dept": "Sales",
+     "published": "2026-11-12",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/A0.576/bdr-business-development-representative/"
+    },
+    {
+     "title": "Finance manager",
+     "location": "Tel Aviv",
+     "dept": "Finance",
+     "published": "2026-11-12",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/B3.57B/finance-manager/"
+    },
+    {
+     "title": "DevOps Tech Lead",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "2026-11-09",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/AE.472/devops-tech-lead/"
+    },
+    {
+     "title": "BI & Data Engineering Team Lead",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/3B.D68/bi-data-engineering-team-lead/"
+    },
+    {
+     "title": "Full-Stack Developer",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/D2.472/full-stack-developer/"
+    },
+    {
+     "title": "Mid-Market & Enterprise Account Executive",
+     "location": "Tel Aviv",
+     "dept": "Sales",
+     "published": "",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/0C.561/mid-market-enterprise-account-executive/"
+    },
+    {
+     "title": "PMM Team Lead",
+     "location": "Tel Aviv",
+     "dept": "Marketing",
+     "published": "",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/27.475/pmm-team-lead/"
+    },
+    {
+     "title": "Senior BI Data Engineer",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "",
+     "url": "https://www.lusha.com/careers/co/tel-aviv/0B.272/senior-bi-data-engineer/"
+    }
+   ],
+   "hooks": [
+    "Lusha posted 5 new roles in Israel in the last 30 days",
+    "83% of open roles are in Israel",
+    "1 roles opened, 0 closed since last snapshot"
+   ]
+  },
+  {
+   "name": "Similarweb",
+   "ats": "greenhouse",
+   "jobs": 48,
+   "israel": 15,
+   "israel_share": 0.31,
+   "new30": 12,
+   "israel_new30": 4,
+   "ai": 5,
+   "ai_israel": 3,
+   "ai_share_israel": 0.2,
+   "teams_israel": [
+    [
+     "R&D",
+     6
     ],
     [
      "GTM",
      4
     ],
     [
-     "Product",
+     "Operations",
      2
     ],
     [
-     "Operations",
-     2
+     "Finance",
+     1
     ]
    ],
    "new_teams": [
     [
      "GTM",
-     6
+     5
     ],
     [
      "R&D",
@@ -5179,14 +5283,14 @@
    "cities": [
     [
      "Tel Aviv",
-     18
+     15
     ]
    ],
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 0,
+   "closed": 3,
    "latest_israel": [
     {
      "title": "Customer Success Manager - Enterprise",
@@ -5252,27 +5356,6 @@
      "url": "https://job-boards.greenhouse.io/similarweb/jobs/8273657"
     },
     {
-     "title": "Director of Product Management -Sales Intelligence",
-     "location": "Tel Aviv, Israel",
-     "dept": "Product",
-     "published": "2026-10-06",
-     "url": "https://job-boards.greenhouse.io/similarweb/jobs/8258464"
-    },
-    {
-     "title": "Senior Data Engineer \u2013 Applied ML",
-     "location": "Tel Aviv, Israel",
-     "dept": "R&D",
-     "published": "2026-09-30",
-     "url": "https://job-boards.greenhouse.io/similarweb/jobs/8239378"
-    },
-    {
-     "title": "Big Data Engineer",
-     "location": "Tel Aviv, Israel",
-     "dept": "R&D",
-     "published": "2026-06-01",
-     "url": "https://job-boards.greenhouse.io/similarweb/jobs/7972320"
-    },
-    {
      "title": "Senior Data Engineer",
      "location": "Tel Aviv-Yafo",
      "dept": "R&D",
@@ -5316,8 +5399,8 @@
     }
    ],
    "hooks": [
-    "4 of Similarweb's 18 Israel roles are AI/ML",
-    "Biggest new push: GTM (6 roles posted this month)"
+    "3 of Similarweb's 15 Israel roles are AI/ML",
+    "Biggest new push: GTM (5 roles posted this month)"
    ]
   },
   {
@@ -5387,7 +5470,7 @@
      "location": "Israel",
      "dept": "G&A",
      "published": "2026-11-11",
-     "url": "https://pentera.io/careers/co/israel/BF.474/system-administrator/all/"
+     "url": "https://pentera.io/careers/co/israel/bf.474/system-administrator/all/"
     },
     {
      "title": "Technical Support - Tier 1",
@@ -5401,21 +5484,21 @@
      "location": "Israel",
      "dept": "Marketing",
      "published": "2026-11-08",
-     "url": "https://pentera.io/careers/co/israel/4E.474/sdr-iberia/all/"
+     "url": "https://pentera.io/careers/co/israel/4E.474/sales-development-representative-iberia/all/"
     },
     {
      "title": "AI Security Researcher",
      "location": "Israel",
      "dept": "Customer Excellence",
      "published": "",
-     "url": "https://pentera.io/careers/co/israel/20.376/ai-security-researcher/all/"
+     "url": "https://pentera.io/careers/co/israel/20.376/ai-security-researcher/all/?t=1796559438639"
     },
     {
      "title": "Cloud Product Manager",
      "location": "Israel",
      "dept": "Product",
      "published": "",
-     "url": "https://pentera.io/careers/co/israel/3c.179/cloud-product-manager/all/"
+     "url": "https://pentera.io/careers/co/israel/3C.179/cloud-product-manager/all/"
     },
     {
      "title": "Lead AI Transformation Engineer",
@@ -5460,18 +5543,18 @@
      "url": "https://pentera.io/careers/co/israel/79.D6D/senior-product-manager/all/"
     },
     {
-     "title": "Senior Software Engineer -  Attack Platform",
+     "title": "Senior Software Engineer -  Attack Engines",
      "location": "Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://pentera.io/careers/co/israel/BB.47E/senior-software-engineer-platform/all/"
+     "url": "https://pentera.io/careers/co/israel/BB.47E/senior-software-engineer-attack-engines/all/"
     },
     {
      "title": "Senior Software Engineer - Attack Infrastructure",
      "location": "Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://pentera.io/careers/co/israel/2F.074/senior-software-engineer-attack-infrastructure/all/"
+     "url": "https://pentera.io/careers/co/israel/2F.074/senior-software-engineer-attack-infrastructure/all/?t=1796555563477"
     },
     {
      "title": "Tech Lead, AI Autonomous Attacker",
@@ -5546,28 +5629,28 @@
      "location": "Israel",
      "dept": "Professional Services",
      "published": "2026-12-01",
-     "url": "https://allcloud.io/careers/co/professional-services/90.570/da-generative-ai-engineer/"
+     "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all/"
     },
     {
      "title": "Project Management Operations",
      "location": "Israel",
      "dept": "Management & Operations",
      "published": "2026-11-26",
-     "url": "https://allcloud.io/careers/co/management-operations/CD.57E/project-management-operations/"
+     "url": "https://allcloud.io/careers/co/israel/CD.57E/project-management-operations/all/?t=1796560726842"
     },
     {
      "title": "AWS Cloud Presale Solution Architect",
      "location": "Israel",
      "dept": "Sales",
      "published": "2026-11-23",
-     "url": "https://allcloud.io/careers/co/sales/AE.474/aws-cloud-presale-solution-architect/"
+     "url": "https://allcloud.io/careers/co/israel/AE.474/aws-cloud-presale-solution-architect/all/?_gl=1*nlz7o9*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArNTYBhCTARIsAFDons-7SKLilPOyhH1DjeGbYw0tTFyzUTUlNq6XMOcqrDURSweP1gXu7_MaAsAdEALw_wcB&gbraid=0AAAAADRW_GjtD_x84Vlsn5QzMKMApZ88N"
     },
     {
      "title": "Backend Developer",
      "location": "Israel",
      "dept": "Professional Services",
      "published": "2026-11-11",
-     "url": "https://allcloud.io/careers/co/professional-services/72.376/backend-developer/"
+     "url": "https://allcloud.io/careers/co/israel/72.376/backend-developer/"
     },
     {
      "title": "D&A - Senior Software Engineer GenAI",
@@ -5588,42 +5671,42 @@
      "location": "Israel",
      "dept": "Sales",
      "published": "",
-     "url": "https://allcloud.io/careers/co/israel/9B.473/data-presale-solution-architect/all/"
+     "url": "https://allcloud.io/careers/co/israel/9B.473/data-presale-solution-architect/all/?_gl=1*1u3ojk2*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArNTYBhCTARIsAFDons-7SKLilPOyhH1DjeGbYw0tTFyzUTUlNq6XMOcqrDURSweP1gXu7_MaAsAdEALw_wcB&gbraid=0AAAAADRW_GjtD_x84Vlsn5QzMKMApZ88N"
     },
     {
      "title": "G&A - Assistant Financial Controller (Maternity Cover)",
      "location": "Israel",
      "dept": "Finance",
      "published": "",
-     "url": "https://allcloud.io/careers/co/finance/1B.472/ga-assistant-financial-controller-maternity-cover/"
+     "url": "https://allcloud.io/careers/co/israel/1B.472/ga-assistant-financial-controller-maternity-cover/all/"
     },
     {
      "title": "G&A - IT Specialist",
      "location": "Israel",
      "dept": "IT/IS",
      "published": "",
-     "url": "https://allcloud.io/careers/co/it-is/3B.47E/ga-it-specialist/"
+     "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all/"
     },
     {
      "title": "G&A - Paralegal Law Student",
      "location": "Israel",
      "dept": "Legal",
      "published": "",
-     "url": "https://allcloud.io/careers/co/legal/D4.476/ga-paralegal-law-student/"
+     "url": "https://allcloud.io/careers/co/israel/D4.476/ga-paralegal-law-student/all/"
     },
     {
      "title": "Marketing Cloud Consultant",
      "location": "Israel",
      "dept": "Professional Services",
      "published": "",
-     "url": "https://allcloud.io/careers/co/professional-services/7A.474/marketing-cloud-consultant/"
+     "url": "https://allcloud.io/careers/co/israel/7A.474/marketing-cloud-consultant/all/"
     },
     {
      "title": "Senior Data Engineer",
      "location": "Israel",
      "dept": "Professional Services",
      "published": "",
-     "url": "https://allcloud.io/careers/co/israel/F2.F6D/da-senior-data-engineer/all/"
+     "url": "https://allcloud.io/careers/co/israel/F2.F6D/senior-data-engineer/all/"
     },
     {
      "title": "Technical Project Manager",
@@ -5636,127 +5719,6 @@
    "hooks": [
     "Biggest new push: Professional Services (6 roles posted this month)"
    ]
-  },
-  {
-   "name": "Lusha",
-   "ats": "comeet",
-   "jobs": 11,
-   "israel": 9,
-   "israel_share": 0.82,
-   "new30": 6,
-   "israel_new30": 4,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0.0,
-   "teams_israel": [
-    [
-     "R&D",
-     5
-    ],
-    [
-     "Sales",
-     2
-    ],
-    [
-     "Finance",
-     1
-    ],
-    [
-     "Marketing",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Sales",
-     2
-    ],
-    [
-     "R&D",
-     2
-    ],
-    [
-     "Legal",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     9
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Senior Business Analyst",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "2026-11-19",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/37.57E/senior-business-analyst/"
-    },
-    {
-     "title": "BDR (Business Development Representative)",
-     "location": "Tel Aviv",
-     "dept": "Sales",
-     "published": "2026-11-12",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/A0.576/bdr-business-development-representative/"
-    },
-    {
-     "title": "Finance manager",
-     "location": "Tel Aviv",
-     "dept": "Finance",
-     "published": "2026-11-12",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/B3.57B/finance-manager/"
-    },
-    {
-     "title": "DevOps Tech Lead",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "2026-11-09",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/AE.472/devops-tech-lead/"
-    },
-    {
-     "title": "BI & Data Engineering Team Lead",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/3B.D68/bi-data-engineering-team-lead/"
-    },
-    {
-     "title": "Full-Stack Developer",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/D2.472/full-stack-developer/"
-    },
-    {
-     "title": "Mid-Market & Enterprise Account Executive",
-     "location": "Tel Aviv",
-     "dept": "Sales",
-     "published": "",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/0C.561/mid-market-ae/"
-    },
-    {
-     "title": "PMM Team Lead",
-     "location": "Tel Aviv",
-     "dept": "Marketing",
-     "published": "",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/27.475/pmm-team-lead/"
-    },
-    {
-     "title": "Senior BI Data Engineer",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "",
-     "url": "https://www.lusha.com/careers/co/tel-aviv/0B.272/senior-bi-data-engineer/"
-    }
-   ],
-   "hooks": []
   },
   {
    "name": "Simply",
@@ -6100,6 +6062,101 @@
    "hooks": []
   },
   {
+   "name": "Fiverr",
+   "ats": "comeet",
+   "jobs": 7,
+   "israel": 5,
+   "israel_share": 0.71,
+   "new30": 5,
+   "israel_new30": 4,
+   "ai": 0,
+   "ai_israel": 0,
+   "ai_share_israel": 0.0,
+   "teams_israel": [
+    [
+     "Marketplace Business Operations",
+     1
+    ],
+    [
+     "Technology",
+     1
+    ],
+    [
+     "G&A",
+     1
+    ],
+    [
+     "Customer Journey",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Marketplace Business Operations",
+     1
+    ],
+    [
+     "Marketing",
+     1
+    ],
+    [
+     "G&A",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     5
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 1,
+   "closed": 0,
+   "latest_israel": [
+    {
+     "title": "Senior FP&A Analyst",
+     "location": "Tel Aviv",
+     "dept": "Finance",
+     "published": "2026-12-06",
+     "url": "https://www.fiverr.com/jobs/RUMuMjZG"
+    },
+    {
+     "title": "Knowledge and Training Specialist",
+     "location": "Tel Aviv",
+     "dept": "Customer Journey",
+     "published": "2026-11-30",
+     "url": "https://www.fiverr.com/jobs/N0UuMjc1"
+    },
+    {
+     "title": "Business Manager",
+     "location": "Tel Aviv",
+     "dept": "Marketplace Business Operations",
+     "published": "2026-11-26",
+     "url": "https://www.fiverr.com/jobs/MzguMTY4?Share"
+    },
+    {
+     "title": "Experienced Legal Counsel",
+     "location": "Tel Aviv",
+     "dept": "G&A",
+     "published": "2026-11-12",
+     "url": "https://www.fiverr.com/jobs/NTMuNTdE"
+    },
+    {
+     "title": "Development Team Leader",
+     "location": "Tel Aviv",
+     "dept": "Technology",
+     "published": "",
+     "url": "https://www.fiverr.com/jobs/QkQuNDdB"
+    }
+   ],
+   "hooks": [
+    "1 roles opened, 0 closed since last snapshot"
+   ]
+  },
+  {
    "name": "Wiz",
    "ats": "greenhouse",
    "jobs": 96,
@@ -6156,7 +6213,7 @@
     "min": 364000,
     "max": 455000
    },
-   "opened": 1,
+   "opened": 0,
    "closed": 0,
    "latest_israel": [
     {
@@ -6258,7 +6315,7 @@
      "url": "https://www.wiz.io/careers/job/4670481006/:title?gh_jid=4670481006"
     },
     {
-     "title": "Software Engineer \u2013 CTO Office",
+     "title": "Software Engineer - CTO Office",
      "location": "Tel Aviv",
      "dept": "Threat & AI Research",
      "published": "2026-02-10",
@@ -6358,8 +6415,7 @@
    ],
    "hooks": [
     "3 of Wiz's 28 Israel roles are AI/ML",
-    "Top US pay posted: Global Leader, Customer Engineering, Google Cloud Security in New York City, $364,000-$455,000 base",
-    "1 roles opened, 0 closed since last snapshot"
+    "Top US pay posted: Global Leader, Customer Engineering, Google Cloud Security in New York City, $364,000-$455,000 base"
    ]
   },
   {
@@ -6578,92 +6634,6 @@
    "hooks": []
   },
   {
-   "name": "Fiverr",
-   "ats": "comeet",
-   "jobs": 6,
-   "israel": 4,
-   "israel_share": 0.67,
-   "new30": 4,
-   "israel_new30": 3,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0.0,
-   "teams_israel": [
-    [
-     "Marketplace Business Operations",
-     1
-    ],
-    [
-     "Technology",
-     1
-    ],
-    [
-     "G&A",
-     1
-    ],
-    [
-     "Customer Journey",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Marketplace Business Operations",
-     1
-    ],
-    [
-     "Marketing",
-     1
-    ],
-    [
-     "G&A",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     4
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Knowledge and Training Specialist",
-     "location": "Tel Aviv",
-     "dept": "Customer Journey",
-     "published": "2026-11-30",
-     "url": "https://www.fiverr.com/jobs/N0UuMjc1"
-    },
-    {
-     "title": "Business Manager",
-     "location": "Tel Aviv",
-     "dept": "Marketplace Business Operations",
-     "published": "2026-11-26",
-     "url": "https://www.fiverr.com/jobs/MzguMTY4"
-    },
-    {
-     "title": "Experienced Legal Counsel",
-     "location": "Tel Aviv",
-     "dept": "G&A",
-     "published": "2026-11-12",
-     "url": "https://www.fiverr.com/jobs/NTMuNTdE?t=1796460251339"
-    },
-    {
-     "title": "Development Team Leader",
-     "location": "Tel Aviv",
-     "dept": "Technology",
-     "published": "",
-     "url": "https://www.fiverr.com/jobs/QkQuNDdB"
-    }
-   ],
-   "hooks": []
-  },
-  {
    "name": "Tailor Brands",
    "ats": "comeet",
    "jobs": 4,
@@ -6755,7 +6725,7 @@
    "jobs": 42,
    "israel": 20,
    "israel_share": 0.48,
-   "new30": 13,
+   "new30": 12,
    "israel_new30": 2,
    "ai": 6,
    "ai_israel": 5,
@@ -6788,8 +6758,8 @@
      2
     ],
     [
-     "Engineering",
-     2
+     "Legal",
+     1
     ]
    ],
    "cities": [
@@ -6950,12 +6920,156 @@
    ]
   },
   {
+   "name": "Zenity",
+   "ats": "comeet",
+   "jobs": 35,
+   "israel": 12,
+   "israel_share": 0.34,
+   "new30": 8,
+   "israel_new30": 2,
+   "ai": 2,
+   "ai_israel": 2,
+   "ai_share_israel": 0.17,
+   "teams_israel": [
+    [
+     "Engineering",
+     6
+    ],
+    [
+     "CTO",
+     3
+    ],
+    [
+     "Security Research",
+     2
+    ],
+    [
+     "Product Management",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Marketing",
+     3
+    ],
+    [
+     "Sales",
+     2
+    ],
+    [
+     "CTO",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     12
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 1,
+   "closed": 0,
+   "latest_israel": [
+    {
+     "title": "Senior Data Infrastructure Engineer",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "2026-12-06",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-data-infrastructure-engineer/D0.670"
+    },
+    {
+     "title": "Red Team Tech Lead",
+     "location": "Tel Aviv",
+     "dept": "CTO",
+     "published": "2026-11-17",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/red-team-tech-lead/E5.57B"
+    },
+    {
+     "title": "CTO Office Team Member",
+     "location": "Tel Aviv",
+     "dept": "CTO",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/cto-office-team-member/74.270"
+    },
+    {
+     "title": "Director of Platform Engineering",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/director-of-platform-engineering/8D.273"
+    },
+    {
+     "title": "Member Of Technical Staff, CTO Office",
+     "location": "Tel Aviv",
+     "dept": "CTO",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/member-of-technical-staff-cto-office/D1.C6F"
+    },
+    {
+     "title": "Senior Applied AI Scientist",
+     "location": "Tel Aviv",
+     "dept": "Security Research",
+     "published": "",
+     "url": "https://zenity.io/careers/tel-aviv-jaffa-tel-aviv-district-israel/senior-applied-ai-scientist/7B.D66"
+    },
+    {
+     "title": "Senior DevOps Engineer",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-devops-engineer/D0.473"
+    },
+    {
+     "title": "Senior Product Manager",
+     "location": "Tel Aviv",
+     "dept": "Product Management",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-product-manager/57.47E"
+    },
+    {
+     "title": "Senior Security Researcher",
+     "location": "Tel Aviv",
+     "dept": "Security Research",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-security-researcher/6A.D32"
+    },
+    {
+     "title": "Senior Software Engineer",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-software-engineer/48.947"
+    },
+    {
+     "title": "Software Architect",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "",
+     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/software-architect/1C.072"
+    },
+    {
+     "title": "Tech Lead Engineer - Device Agent",
+     "location": "Tel Aviv",
+     "dept": "Engineering",
+     "published": "",
+     "url": "https://zenity.io/careers/tel-aviv-jaffa-tel-aviv-district-israel/tech-lead-engineer-device-agent/73.D6E"
+    }
+   ],
+   "hooks": [
+    "1 roles opened, 0 closed since last snapshot"
+   ]
+  },
+  {
    "name": "Navan",
    "ats": "greenhouse",
    "jobs": 233,
    "israel": 11,
    "israel_share": 0.05,
-   "new30": 50,
+   "new30": 49,
    "israel_new30": 2,
    "ai": 9,
    "ai_israel": 2,
@@ -6981,7 +7095,7 @@
    "new_teams": [
     [
      "Sales",
-     11
+     10
     ],
     [
      "Global Operations and Service (GOS)",
@@ -7006,8 +7120,8 @@
     "min": 318750,
     "max": 425000
    },
-   "opened": 1,
-   "closed": 10,
+   "opened": 0,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Staff Full-Stack Engineer, Ava",
@@ -7088,9 +7202,8 @@
     }
    ],
    "hooks": [
-    "Biggest new push: Sales (11 roles posted this month)",
-    "Top US pay posted: Regional Director, Enterprise Sales in Boston, MA, $318,750-$425,000 base",
-    "1 roles opened, 10 closed since last snapshot"
+    "Biggest new push: Sales (10 roles posted this month)",
+    "Top US pay posted: Regional Director, Enterprise Sales in Boston, MA, $318,750-$425,000 base"
    ]
   },
   {
@@ -7153,49 +7266,49 @@
      "location": "Israel",
      "dept": "Cyber Security Services",
      "published": "2026-12-03",
-     "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all/?category=98&hubs_post=blog.hubspot.com/marketing/good-boss-energy&hubs_signup-cta=cta_button&hubs_signup-url=blog.hubspot.com/marketing/good-boss-energy"
+     "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all/"
     },
     {
      "title": "Cyber Security Consultant",
      "location": "Israel",
      "dept": "Cyber Security Services",
      "published": "2026-12-03",
-     "url": "https://www.sygnia.co/careers/co/israel/0F.574/cyber-security-consultant/all/?_gl=1"
+     "url": "https://www.sygnia.co/careers/co/israel/0F.574/cyber-security-consultant/all/?_bt=BAh7BkkiC19yYWlscwY6BkVUewhJIglkYXRhBjsAVEkiEGJlbm92ZWwuY29tBjsARkkiCGV4cAY7AFRJIh0yMDI2LTA2LTE1VDE2OjMxOjExLjg3NFoGOwBUSSIIcHVyBjsAVEkiHnBlcm1hbmVudF9wYXNzd29yZF9ieXBhc3MGOwBG--78b456cb4dd13e4bbf340e2db74b1846af543aa5"
     },
     {
      "title": "Detection  Engineer",
      "location": "Israel",
      "dept": "Velocity MDR",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/49.477/detection-engineer/all/?_hsenc=p2ANqtz-_eTJNnSbK0JbIp5SOkDeuPm_c29oqjxQeXGUMSeqrJpt2J9MYnCzfx0a4b7GdEm1-z6cbP1Ut24hZJXbiJNc6TlY7KpA&_hsmi=2"
+     "url": "https://www.sygnia.co/careers/co/israel/49.477/detection-engineer/all/"
     },
     {
      "title": "Incident Response Expert",
      "location": "Israel",
      "dept": "Incident Response",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/cf.53a/incident-response-expert/all/"
+     "url": "https://www.sygnia.co/careers/co/israel/CF.53A/incident-response-expert/all/?_bt=BAh7BkkiC19yYWlscwY6BkVUewhJIglkYXRhBjsAVEkiEGJlbm92ZWwuY29tBjsARkkiCGV4cAY7AFRJIh0yMDI2LTA2LTE1VDE2OjMxOjExLjg3NFoGOwBUSSIIcHVyBjsAVEkiHnBlcm1hbmVudF9wYXNzd29yZF9ieXBhc3MGOwBG--78b456cb4dd13e4bbf340e2db74b1846af543aa5"
     },
     {
      "title": "Incident Response Manager",
      "location": "Israel",
      "dept": "Incident Response",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/8C.27D/incident-response-manager/all/?://www_google_com/=&utm_medium%E2%80%A6=undefinedpagepagepage/13/"
+     "url": "https://www.sygnia.co/careers/co/israel/8C.27D/incident-response-manager/all/"
     },
     {
      "title": "Incident Response Team Lead",
      "location": "Israel",
      "dept": "Incident Response",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/EA.370/incident-response-team-lead/all/?_gl=1"
+     "url": "https://www.sygnia.co/careers/co/israel/EA.370/incident-response-team-lead/all/?_bt=BAh7BkkiC19yYWlscwY6BkVUewhJIglkYXRhBjsAVEkiEGJlbm92ZWwuY29tBjsARkkiCGV4cAY7AFRJIh0yMDI2LTA2LTE1VDE2OjMxOjExLjg3NFoGOwBUSSIIcHVyBjsAVEkiHnBlcm1hbmVudF9wYXNzd29yZF9ieXBhc3MGOwBG--78b456cb4dd13e4bbf340e2db74b1846af543aa5"
     },
     {
      "title": "Senior DevOps Engineer",
      "location": "Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/0C.278/senior-devops-engineer/all???????service_filter=&category=98"
+     "url": "https://www.sygnia.co/careers/co/israel/0C.278/senior-devops-engineer/all/?from_search_result=true&noamp=mobile"
     },
     {
      "title": "Senior DevSecOps Engineer",
@@ -7209,14 +7322,14 @@
      "location": "Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/CB.27E/senior-full-stack-engineer/all/?_gl=1"
+     "url": "https://www.sygnia.co/careers/co/israel/CB.27E/senior-full-stack-engineer/all/?category=98&hubs_post=blog.hubspot.com/marketing/good-boss-energy&hubs_signup-cta=null&hubs_signup-url=blog.hubspot.com/website/wordpress-themes"
     },
     {
      "title": "SOC Analyst",
      "location": "Israel",
      "dept": "Velocity MDR",
      "published": "",
-     "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all/"
+     "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all/?utm_creative_format=webpage&utm_marketing_tactic=website"
     }
    ],
    "hooks": []
@@ -7350,7 +7463,7 @@
    "jobs": 28,
    "israel": 9,
    "israel_share": 0.32,
-   "new30": 8,
+   "new30": 7,
    "israel_new30": 2,
    "ai": 1,
    "ai_israel": 0,
@@ -7379,11 +7492,11 @@
      3
     ],
     [
-     "Customer Success",
+     "Tech Ops",
      1
     ],
     [
-     "Tech Ops",
+     "Demand",
      1
     ]
    ],
@@ -7585,106 +7698,6 @@
    ]
   },
   {
-   "name": "Yotpo",
-   "ats": "greenhouse",
-   "jobs": 12,
-   "israel": 6,
-   "israel_share": 0.5,
-   "new30": 3,
-   "israel_new30": 2,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0.0,
-   "teams_israel": [
-    [
-     "Product",
-     2
-    ],
-    [
-     "R&D",
-     2
-    ],
-    [
-     "Finance",
-     1
-    ],
-    [
-     "Human Resources",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Finance",
-     1
-    ],
-    [
-     "Product",
-     1
-    ],
-    [
-     "Customer Success",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     6
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 1,
-   "latest_israel": [
-    {
-     "title": "Product Builder",
-     "location": "Tel Aviv",
-     "dept": "Product",
-     "published": "2026-11-23",
-     "url": "https://www.yotpo.com/careers/gid-8412583?gh_jid=8412583"
-    },
-    {
-     "title": "LTD Controller",
-     "location": "Tel Aviv",
-     "dept": "Finance",
-     "published": "2026-11-05",
-     "url": "https://www.yotpo.com/careers/gid-8355055?gh_jid=8355055"
-    },
-    {
-     "title": "Product Designer",
-     "location": "Tel Aviv",
-     "dept": "Product",
-     "published": "2026-10-19",
-     "url": "https://www.yotpo.com/careers/gid-8301582?gh_jid=8301582"
-    },
-    {
-     "title": "Staff Engineer - Office of the CTO",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "2026-09-17",
-     "url": "https://www.yotpo.com/careers/gid-8211515?gh_jid=8211515"
-    },
-    {
-     "title": "Senior Talent Acquisition Partner",
-     "location": "Tel Aviv",
-     "dept": "Human Resources",
-     "published": "2026-08-19",
-     "url": "https://www.yotpo.com/careers/gid-8141466?gh_jid=8141466"
-    },
-    {
-     "title": "Software Engineer",
-     "location": "Tel Aviv",
-     "dept": "R&D",
-     "published": "2025-05-11",
-     "url": "https://www.yotpo.com/careers/gid-6879751?gh_jid=6879751"
-    }
-   ],
-   "hooks": []
-  },
-  {
    "name": "Axonius",
    "ats": "greenhouse",
    "jobs": 19,
@@ -7737,7 +7750,7 @@
     "min": 415000,
     "max": 435000
    },
-   "opened": 1,
+   "opened": 0,
    "closed": 0,
    "latest_israel": [
     {
@@ -7777,8 +7790,7 @@
     }
    ],
    "hooks": [
-    "Top US pay posted: Area Sales Director, Southwest in Remote US, $415,000-$435,000 base",
-    "1 roles opened, 0 closed since last snapshot"
+    "Top US pay posted: Area Sales Director, Southwest in Remote US, $415,000-$435,000 base"
    ]
   },
   {
@@ -7870,9 +7882,9 @@
    "jobs": 10,
    "israel": 5,
    "israel_share": 0.5,
-   "new30": 3,
+   "new30": 4,
    "israel_new30": 2,
-   "ai": 1,
+   "ai": 2,
    "ai_israel": 0,
    "ai_share_israel": 0.0,
    "teams_israel": [
@@ -7892,7 +7904,7 @@
    "new_teams": [
     [
      "CGS",
-     1
+     2
     ],
     [
      "GTM - Sales",
@@ -7912,8 +7924,8 @@
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 0,
-   "closed": 0,
+   "opened": 1,
+   "closed": 1,
    "latest_israel": [
     {
      "title": "Business Development Representative (BDR)",
@@ -7951,74 +7963,9 @@
      "url": "https://jobs.ashbyhq.com/mend-io/f4a655af-c35f-4efc-90ee-fc30889b510f"
     }
    ],
-   "hooks": []
-  },
-  {
-   "name": "HoneyBook",
-   "ats": "ashby",
-   "jobs": 3,
-   "israel": 3,
-   "israel_share": 1.0,
-   "new30": 2,
-   "israel_new30": 2,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0.0,
-   "teams_israel": [
-    [
-     "Marketing",
-     2
-    ],
-    [
-     "Development",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Development",
-     1
-    ],
-    [
-     "Marketing",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     3
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Social Media Manager",
-     "location": "Tel Aviv",
-     "dept": "Marketing",
-     "published": "2026-11-30",
-     "url": "https://jobs.ashbyhq.com/honeybook/45559db8-fa15-4d30-82e8-10e214e3e4d3"
-    },
-    {
-     "title": "Application Security Engineer",
-     "location": "Tel Aviv",
-     "dept": "Development",
-     "published": "2026-11-05",
-     "url": "https://jobs.ashbyhq.com/honeybook/51f60adf-2c76-40f7-a462-1f03d96911c8"
-    },
-    {
-     "title": "Senior Marketing Designer",
-     "location": "Tel Aviv",
-     "dept": "Marketing",
-     "published": "2026-11-03",
-     "url": "https://jobs.ashbyhq.com/honeybook/5b41fb85-7d2a-4186-a26a-94f9afb66973"
-    }
-   ],
-   "hooks": []
+   "hooks": [
+    "1 roles opened, 1 closed since last snapshot"
+   ]
   },
   {
    "name": "DoorLoop",
@@ -8092,263 +8039,6 @@
    "hooks": []
   },
   {
-   "name": "Zenity",
-   "ats": "comeet",
-   "jobs": 34,
-   "israel": 11,
-   "israel_share": 0.32,
-   "new30": 7,
-   "israel_new30": 1,
-   "ai": 2,
-   "ai_israel": 2,
-   "ai_share_israel": 0.18,
-   "teams_israel": [
-    [
-     "Engineering",
-     5
-    ],
-    [
-     "CTO",
-     3
-    ],
-    [
-     "Security Research",
-     2
-    ],
-    [
-     "Product Management",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Marketing",
-     3
-    ],
-    [
-     "Sales",
-     2
-    ],
-    [
-     "CTO",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     11
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Red Team Tech Lead",
-     "location": "Tel Aviv",
-     "dept": "CTO",
-     "published": "2026-11-17",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/red-team-tech-lead/E5.57B"
-    },
-    {
-     "title": "CTO Office Team Member",
-     "location": "Tel Aviv",
-     "dept": "CTO",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/cto-office-team-member/74.270"
-    },
-    {
-     "title": "Director of Platform Engineering",
-     "location": "Tel Aviv",
-     "dept": "Engineering",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/director-of-platform-engineering/8D.273"
-    },
-    {
-     "title": "Member Of Technical Staff, CTO Office",
-     "location": "Tel Aviv",
-     "dept": "CTO",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/member-of-technical-staff-cto-office/D1.C6F"
-    },
-    {
-     "title": "Senior Applied AI Scientist",
-     "location": "Tel Aviv",
-     "dept": "Security Research",
-     "published": "",
-     "url": "https://zenity.io/careers/tel-aviv-jaffa-tel-aviv-district-israel/senior-applied-ai-scientist/7B.D66?=&utm_campaign=&utm_id=&hsa_acc=5220214917&hsa_cam=&hsa_grp=&hsa_ad=-4775094083018346251&hsa_src=&hsa_tgt=&hsa_kw=&hsa_mt=b&hsa_net=adwords&hsa_ver=3"
-    },
-    {
-     "title": "Senior DevOps Engineer",
-     "location": "Tel Aviv",
-     "dept": "Engineering",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-devops-engineer/D0.473"
-    },
-    {
-     "title": "Senior Product Manager",
-     "location": "Tel Aviv",
-     "dept": "Product Management",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-product-manager/57.47E"
-    },
-    {
-     "title": "Senior Security Researcher",
-     "location": "Tel Aviv",
-     "dept": "Security Research",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-security-researcher/6A.D32"
-    },
-    {
-     "title": "Senior Software Engineer",
-     "location": "Tel Aviv",
-     "dept": "Engineering",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/senior-software-engineer/48.947"
-    },
-    {
-     "title": "Software Architect",
-     "location": "Tel Aviv",
-     "dept": "Engineering",
-     "published": "",
-     "url": "https://zenity.io/careers/hybrid-tel-aviv-jaffa-tel-aviv-district-israel/software-architect/1C.072"
-    },
-    {
-     "title": "Tech Lead Engineer - Device Agent",
-     "location": "Tel Aviv",
-     "dept": "Engineering",
-     "published": "",
-     "url": "https://zenity.io/careers/tel-aviv-jaffa-tel-aviv-district-israel/tech-lead-engineer-device-agent/73.D6E"
-    }
-   ],
-   "hooks": []
-  },
-  {
-   "name": "Mixtiles",
-   "ats": "greenhouse",
-   "jobs": 12,
-   "israel": 10,
-   "israel_share": 0.83,
-   "new30": 1,
-   "israel_new30": 1,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0.0,
-   "teams_israel": [
-    [
-     "Marketing",
-     3
-    ],
-    [
-     "Engineering",
-     3
-    ],
-    [
-     "Operations",
-     2
-    ],
-    [
-     "Data Analysis",
-     1
-    ]
-   ],
-   "new_teams": [
-    [
-     "Marketing",
-     1
-    ]
-   ],
-   "cities": [
-    [
-     "Tel Aviv",
-     10
-    ]
-   ],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 0,
-   "closed": 0,
-   "latest_israel": [
-    {
-     "title": "Director Revenue Growth, easyplant",
-     "location": "Tel-Aviv",
-     "dept": "Marketing",
-     "published": "2026-11-25",
-     "url": "https://www.mixtiles.com/positions/8961754002?gh_jid=8961754002"
-    },
-    {
-     "title": "Data Analyst Lead, easyplant",
-     "location": "Tel-Aviv",
-     "dept": "Data Analysis",
-     "published": "2026-10-25",
-     "url": "https://www.mixtiles.com/positions/8915138002?gh_jid=8915138002"
-    },
-    {
-     "title": "Creative Director, Oasis",
-     "location": "Tel-Aviv",
-     "dept": "Marketing",
-     "published": "2026-10-06",
-     "url": "https://www.mixtiles.com/positions/8869904002?gh_jid=8869904002"
-    },
-    {
-     "title": "Head of Supply Chain, easyplant",
-     "location": "Tel-Aviv",
-     "dept": "Operations",
-     "published": "2026-09-09",
-     "url": "https://www.mixtiles.com/positions/8789320002?gh_jid=8789320002"
-    },
-    {
-     "title": "Operations Manager, Oasis",
-     "location": "Tel-Aviv",
-     "dept": "Operations",
-     "published": "2026-08-20",
-     "url": "https://www.mixtiles.com/positions/8732366002?gh_jid=8732366002"
-    },
-    {
-     "title": "VP Data",
-     "location": "Tel-Aviv",
-     "dept": "Engineering",
-     "published": "2026-06-17",
-     "url": "https://www.mixtiles.com/positions/7706697002?gh_jid=7706697002"
-    },
-    {
-     "title": "Engineering Manager, Oasis",
-     "location": "Tel-Aviv",
-     "dept": "Engineering",
-     "published": "2026-05-10",
-     "url": "https://www.mixtiles.com/positions/8542310002?gh_jid=8542310002"
-    },
-    {
-     "title": "Growth Lead",
-     "location": "Tel-Aviv",
-     "dept": "Marketing",
-     "published": "2025-10-09",
-     "url": "https://www.mixtiles.com/positions/8204477002?gh_jid=8204477002"
-    },
-    {
-     "title": "IT Manager",
-     "location": "Tel-Aviv",
-     "dept": "No Department",
-     "published": "2024-10-01",
-     "url": "https://www.mixtiles.com/positions/7625858002?gh_jid=7625858002"
-    },
-    {
-     "title": "Senior Full Stack Engineer",
-     "location": "Tel-Aviv",
-     "dept": "Engineering",
-     "published": "2021-06-08",
-     "url": "https://www.mixtiles.com/positions/5315164002?gh_jid=5315164002"
-    }
-   ],
-   "hooks": [
-    "83% of open roles are in Israel"
-   ]
-  },
-  {
    "name": "Coralogix",
    "ats": "comeet",
    "jobs": 58,
@@ -8400,7 +8090,7 @@
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 2,
+   "opened": 0,
    "closed": 0,
    "latest_israel": [
     {
@@ -8450,7 +8140,7 @@
      "location": "Ramat Gan, Israel",
      "dept": "Customer Success",
      "published": "",
-     "url": "https://coralogix.com/careers/co/ramat-gan-israel/6D.173/technical-account-manager-il/all/"
+     "url": "https://coralogix.com/careers/co/ramat-gan-israel/6D.173/technical-account-manager-il/all/#apply"
     },
     {
      "title": "VP Business Applications",
@@ -8468,57 +8158,165 @@
     }
    ],
    "hooks": [
-    "Biggest new push: Customer Success (8 roles posted this month)",
-    "2 roles opened, 0 closed since last snapshot"
+    "Biggest new push: Customer Success (8 roles posted this month)"
    ]
   },
   {
-   "name": "Forter",
+   "name": "Mixtiles",
    "ats": "greenhouse",
-   "jobs": 22,
-   "israel": 7,
-   "israel_share": 0.32,
-   "new30": 6,
+   "jobs": 11,
+   "israel": 9,
+   "israel_share": 0.82,
+   "new30": 1,
    "israel_new30": 1,
    "ai": 0,
    "ai_israel": 0,
    "ai_share_israel": 0.0,
    "teams_israel": [
     [
-     "Decision Science",
+     "Engineering",
      3
     ],
     [
-     "Finance",
+     "Marketing",
      2
     ],
     [
-     "Other",
-     1
+     "Operations",
+     2
     ],
     [
-     "Product",
+     "Data Analysis",
      1
     ]
    ],
    "new_teams": [
     [
-     "Customer Success",
-     1
-    ],
-    [
-     "Decision Science",
-     1
-    ],
-    [
-     "Solutions Consulting",
+     "Marketing",
      1
     ]
    ],
    "cities": [
     [
      "Tel Aviv",
-     7
+     9
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 0,
+   "closed": 1,
+   "latest_israel": [
+    {
+     "title": "Director Revenue Growth, easyplant",
+     "location": "Tel-Aviv",
+     "dept": "Marketing",
+     "published": "2026-11-25",
+     "url": "https://www.mixtiles.com/positions/8961754002?gh_jid=8961754002"
+    },
+    {
+     "title": "Data Analyst Lead, easyplant",
+     "location": "Tel-Aviv",
+     "dept": "Data Analysis",
+     "published": "2026-10-25",
+     "url": "https://www.mixtiles.com/positions/8915138002?gh_jid=8915138002"
+    },
+    {
+     "title": "Head of Supply Chain, easyplant",
+     "location": "Tel-Aviv",
+     "dept": "Operations",
+     "published": "2026-09-09",
+     "url": "https://www.mixtiles.com/positions/8789320002?gh_jid=8789320002"
+    },
+    {
+     "title": "Operations Manager, Oasis",
+     "location": "Tel-Aviv",
+     "dept": "Operations",
+     "published": "2026-08-20",
+     "url": "https://www.mixtiles.com/positions/8732366002?gh_jid=8732366002"
+    },
+    {
+     "title": "VP Data",
+     "location": "Tel-Aviv",
+     "dept": "Engineering",
+     "published": "2026-06-17",
+     "url": "https://www.mixtiles.com/positions/7706697002?gh_jid=7706697002"
+    },
+    {
+     "title": "Engineering Manager, Oasis",
+     "location": "Tel-Aviv",
+     "dept": "Engineering",
+     "published": "2026-05-10",
+     "url": "https://www.mixtiles.com/positions/8542310002?gh_jid=8542310002"
+    },
+    {
+     "title": "Growth Lead",
+     "location": "Tel-Aviv",
+     "dept": "Marketing",
+     "published": "2025-10-09",
+     "url": "https://www.mixtiles.com/positions/8204477002?gh_jid=8204477002"
+    },
+    {
+     "title": "IT Manager",
+     "location": "Tel-Aviv",
+     "dept": "No Department",
+     "published": "2024-10-01",
+     "url": "https://www.mixtiles.com/positions/7625858002?gh_jid=7625858002"
+    },
+    {
+     "title": "Senior Full Stack Engineer",
+     "location": "Tel-Aviv",
+     "dept": "Engineering",
+     "published": "2021-06-08",
+     "url": "https://www.mixtiles.com/positions/5315164002?gh_jid=5315164002"
+    }
+   ],
+   "hooks": []
+  },
+  {
+   "name": "Yotpo",
+   "ats": "greenhouse",
+   "jobs": 12,
+   "israel": 6,
+   "israel_share": 0.5,
+   "new30": 2,
+   "israel_new30": 1,
+   "ai": 0,
+   "ai_israel": 0,
+   "ai_share_israel": 0.0,
+   "teams_israel": [
+    [
+     "Product",
+     2
+    ],
+    [
+     "R&D",
+     2
+    ],
+    [
+     "Finance",
+     1
+    ],
+    [
+     "Human Resources",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Product",
+     1
+    ],
+    [
+     "Customer Success",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     6
     ]
    ],
    "us_pay_roles": 0,
@@ -8528,53 +8326,46 @@
    "closed": 0,
    "latest_israel": [
     {
-     "title": "Operations Analyst Student",
-     "location": "Israel - Tel Aviv",
-     "dept": "Decision Science",
-     "published": "2026-12-03",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8968403002"
-    },
-    {
-     "title": "Senior Manager, Procurement & Sourcing",
-     "location": "Israel - Tel Aviv",
-     "dept": "Finance",
-     "published": "2026-11-03",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8926342002"
-    },
-    {
-     "title": "Decision Analyst",
-     "location": "Israel - Tel Aviv",
-     "dept": "Decision Science",
-     "published": "2026-11-01",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8909332002"
-    },
-    {
-     "title": "Decision Scientist",
-     "location": "Israel - Tel Aviv",
-     "dept": "Decision Science",
-     "published": "2026-11-01",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8909336002"
-    },
-    {
-     "title": "Senior Product Manager \u2013 Chargeback Recovery & Dispute Management",
-     "location": "Israel - Tel Aviv",
+     "title": "Product Builder",
+     "location": "Tel Aviv",
      "dept": "Product",
-     "published": "2026-11-01",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8878373002"
+     "published": "2026-11-23",
+     "url": "https://www.yotpo.com/careers/gid-8412583?gh_jid=8412583"
     },
     {
-     "title": "Accounts Payable Specialist",
-     "location": "Israel - Tel Aviv",
+     "title": "LTD Controller",
+     "location": "Tel Aviv",
      "dept": "Finance",
-     "published": "2026-10-23",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/8905280002"
+     "published": "2026-11-05",
+     "url": "https://www.yotpo.com/careers/gid-8355055?gh_jid=8355055"
     },
     {
-     "title": "General Application (Israel)",
-     "location": "Israel - Tel Aviv",
-     "dept": "",
-     "published": "2022-08-25",
-     "url": "https://job-boards.greenhouse.io/forter/jobs/6349983002"
+     "title": "Product Designer",
+     "location": "Tel Aviv",
+     "dept": "Product",
+     "published": "2026-10-19",
+     "url": "https://www.yotpo.com/careers/gid-8301582?gh_jid=8301582"
+    },
+    {
+     "title": "Staff Engineer - Office of the CTO",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "2026-09-17",
+     "url": "https://www.yotpo.com/careers/gid-8211515?gh_jid=8211515"
+    },
+    {
+     "title": "Senior Talent Acquisition Partner",
+     "location": "Tel Aviv",
+     "dept": "Human Resources",
+     "published": "2026-08-19",
+     "url": "https://www.yotpo.com/careers/gid-8141466?gh_jid=8141466"
+    },
+    {
+     "title": "Software Engineer",
+     "location": "Tel Aviv",
+     "dept": "R&D",
+     "published": "2025-05-11",
+     "url": "https://www.yotpo.com/careers/gid-6879751?gh_jid=6879751"
     }
    ],
    "hooks": []
@@ -8645,7 +8436,7 @@
      "location": "Tel Aviv - Israel",
      "dept": "Marketing",
      "published": "",
-     "url": "https://www.comeet.com/jobs/port/59.004/paid-media-specialist/AF.279"
+     "url": "https://www.comeet.com/jobs/port/59.004/paid-media-specialist/AF.279?t=1796478540902"
     },
     {
      "title": "Senior Backend Engineer",
@@ -8659,7 +8450,7 @@
      "location": "Tel Aviv - Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://www.comeet.com/jobs/port/59.004/senior-full-stack-engineer/F8.661?ref=lennysjobs"
+     "url": "https://www.comeet.com/jobs/port/59.004/senior-full-stack-engineer/F8.661"
     }
    ],
    "hooks": [
@@ -8828,7 +8619,7 @@
   {
    "name": "Papaya Global",
    "ats": "comeet",
-   "jobs": 33,
+   "jobs": 32,
    "israel": 4,
    "israel_share": 0.12,
    "new30": 12,
@@ -8892,14 +8683,14 @@
      "location": "Herzliya",
      "dept": "Revenue",
      "published": "",
-     "url": "https://www.papayaglobal.com/positions/enterprise-account-manageril/"
+     "url": "https://www.papayaglobal.com/positions/enterprise-account-manageril/?Share"
     },
     {
      "title": "Implementation Manager",
      "location": "Herzliya",
      "dept": "Operations",
      "published": "",
-     "url": "https://www.papayaglobal.com/positions/implementation-manager-56/"
+     "url": "https://www.papayaglobal.com/positions/implementation-manager-56/?_gl=1*1bqj0wm*_up*MQ..*_ga*NzAxNzA4ODA5LjE3OTY1NjA2Mjg.*_ga_GSH9QPV469*czE3OTY1NjA2MjYkbzEkZzAkdDE3OTY1NjA2MjYkajYwJGwwJGg0MTY0MzcxMDA."
     },
     {
      "title": "Product Manager",
@@ -8974,7 +8765,7 @@
      "location": "Overwolf's lair",
      "dept": "Legal",
      "published": "",
-     "url": "https://careers.overwolf.com/career/FC.37D?t=1796302039061"
+     "url": "https://careers.overwolf.com/career/FC.37D?src=LinkedIn"
     },
     {
      "title": "Developer Relations Manager",
@@ -8989,6 +8780,69 @@
      "dept": "Overwolf Ads",
      "published": "",
      "url": "https://careers.overwolf.com/career/2A.27B"
+    }
+   ],
+   "hooks": []
+  },
+  {
+   "name": "HoneyBook",
+   "ats": "ashby",
+   "jobs": 3,
+   "israel": 3,
+   "israel_share": 1.0,
+   "new30": 1,
+   "israel_new30": 1,
+   "ai": 0,
+   "ai_israel": 0,
+   "ai_share_israel": 0.0,
+   "teams_israel": [
+    [
+     "Marketing",
+     2
+    ],
+    [
+     "Development",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Marketing",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     3
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 0,
+   "closed": 0,
+   "latest_israel": [
+    {
+     "title": "Social Media Manager",
+     "location": "Tel Aviv",
+     "dept": "Marketing",
+     "published": "2026-11-30",
+     "url": "https://jobs.ashbyhq.com/honeybook/45559db8-fa15-4d30-82e8-10e214e3e4d3"
+    },
+    {
+     "title": "Application Security Engineer",
+     "location": "Tel Aviv",
+     "dept": "Development",
+     "published": "2026-11-05",
+     "url": "https://jobs.ashbyhq.com/honeybook/51f60adf-2c76-40f7-a462-1f03d96911c8"
+    },
+    {
+     "title": "Senior Marketing Designer",
+     "location": "Tel Aviv",
+     "dept": "Marketing",
+     "published": "2026-11-03",
+     "url": "https://jobs.ashbyhq.com/honeybook/5b41fb85-7d2a-4186-a26a-94f9afb66973"
     }
    ],
    "hooks": []
@@ -9052,7 +8906,7 @@
      "location": "Tel-Aviv",
      "dept": "Engineering",
      "published": "",
-     "url": "https://www.qodo.ai/careers/co/tel-aviv/FD.669/research-engineer/all/"
+     "url": "https://www.qodo.ai/careers/co/tel-aviv/fd.669/research-engineer/all/?gtm_latency=1"
     },
     {
      "title": "Senior Product Manager",
@@ -9258,10 +9112,10 @@
   {
    "name": "Windward",
    "ats": "ashby",
-   "jobs": 8,
+   "jobs": 9,
    "israel": 2,
-   "israel_share": 0.25,
-   "new30": 3,
+   "israel_share": 0.22,
+   "new30": 4,
    "israel_new30": 1,
    "ai": 0,
    "ai_israel": 0,
@@ -9275,7 +9129,7 @@
    "new_teams": [
     [
      "Sales",
-     2
+     3
     ],
     [
      "Product",
@@ -9296,7 +9150,7 @@
     "min": 180000,
     "max": 210000
    },
-   "opened": 0,
+   "opened": 1,
    "closed": 0,
    "latest_israel": [
     {
@@ -9315,7 +9169,8 @@
     }
    ],
    "hooks": [
-    "Top US pay posted: Senior DevOps in Washington DC, $180,000-$210,000 base"
+    "Top US pay posted: Senior DevOps in Washington DC, $180,000-$210,000 base",
+    "1 roles opened, 0 closed since last snapshot"
    ]
   },
   {
@@ -9363,7 +9218,7 @@
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 1,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "Frontend Engineer",
@@ -9443,7 +9298,7 @@
      "location": "Tel Aviv, Israel",
      "dept": "Customer Success",
      "published": "",
-     "url": "https://optibus.com/company/careers/jobs/co/tel-aviv-israel/8C.C6B/global-vp-of-customer-success/"
+     "url": "https://optibus.com/company/careers/jobs/co/tel-aviv-israel/8C.C6B/global-vp-of-customer-success/all/"
     }
    ],
    "hooks": []
@@ -9640,7 +9495,7 @@
    "us_pay_median_mid": null,
    "top_paid": null,
    "opened": 0,
-   "closed": 1,
+   "closed": 0,
    "latest_israel": [
     {
      "title": "AI Builder",
@@ -9960,7 +9815,7 @@
      "location": "Tel Aviv, Israel",
      "dept": "Customer Success",
      "published": "",
-     "url": "https://www.oligo.security/positions/position-03_f6b"
+     "url": "https://www.oligo.security/positions/position-03_f6b?t=1795959328015"
     },
     {
      "title": "Linux Security Researcher",
@@ -9974,7 +9829,7 @@
      "location": "Tel Aviv, Israel",
      "dept": "R&D",
      "published": "",
-     "url": "https://www.oligo.security/positions/position-12_f54?gh_src=Red+Dot+Capital+Partners+job+board&ref=technadu.com"
+     "url": "https://www.oligo.security/positions/position-12_f54"
     },
     {
      "title": "Low-level Quality Lead",
@@ -10009,7 +9864,7 @@
      "location": "Tel Aviv, Israel",
      "dept": "Customer Success",
      "published": "",
-     "url": "https://www.oligo.security/positions/position-95_076"
+     "url": "https://www.oligo.security/positions/position-95_076?_gl=1*25pyh8*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIx6nBnq6PmAMVzkl_AB1N-w60EAAYAiAAEgKJ4PD_BwE&gbraid=0AAAAAqEd8j_A3EgrkLtx2pvz6SlJYZwzk"
     }
    ],
    "hooks": []
@@ -10017,10 +9872,10 @@
   {
    "name": "Taboola",
    "ats": "greenhouse",
-   "jobs": 30,
+   "jobs": 31,
    "israel": 6,
-   "israel_share": 0.2,
-   "new30": 6,
+   "israel_share": 0.19,
+   "new30": 7,
    "israel_new30": 0,
    "ai": 1,
    "ai_israel": 0,
@@ -10063,8 +9918,8 @@
      6
     ]
    ],
-   "us_pay_roles": 4,
-   "us_pay_median_mid": 223000,
+   "us_pay_roles": 5,
+   "us_pay_median_mid": 146000,
    "top_paid": {
     "title": "VP, Enterprise Advertising Sales - North America",
     "location": "New York City (NYC), New York, United States",
@@ -10123,6 +9978,106 @@
    ]
   },
   {
+   "name": "Forter",
+   "ats": "greenhouse",
+   "jobs": 21,
+   "israel": 6,
+   "israel_share": 0.29,
+   "new30": 5,
+   "israel_new30": 0,
+   "ai": 0,
+   "ai_israel": 0,
+   "ai_share_israel": 0.0,
+   "teams_israel": [
+    [
+     "Finance",
+     2
+    ],
+    [
+     "Decision Science",
+     2
+    ],
+    [
+     "Other",
+     1
+    ],
+    [
+     "Product",
+     1
+    ]
+   ],
+   "new_teams": [
+    [
+     "Customer Success",
+     1
+    ],
+    [
+     "Solutions Consulting",
+     1
+    ],
+    [
+     "Marketing",
+     1
+    ]
+   ],
+   "cities": [
+    [
+     "Tel Aviv",
+     6
+    ]
+   ],
+   "us_pay_roles": 0,
+   "us_pay_median_mid": null,
+   "top_paid": null,
+   "opened": 0,
+   "closed": 1,
+   "latest_israel": [
+    {
+     "title": "Senior Manager, Procurement & Sourcing",
+     "location": "Israel - Tel Aviv",
+     "dept": "Finance",
+     "published": "2026-11-03",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/8926342002"
+    },
+    {
+     "title": "Decision Analyst",
+     "location": "Israel - Tel Aviv",
+     "dept": "Decision Science",
+     "published": "2026-11-01",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/8909332002"
+    },
+    {
+     "title": "Decision Scientist",
+     "location": "Israel - Tel Aviv",
+     "dept": "Decision Science",
+     "published": "2026-11-01",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/8909336002"
+    },
+    {
+     "title": "Senior Product Manager \u2013 Chargeback Recovery & Dispute Management",
+     "location": "Israel - Tel Aviv",
+     "dept": "Product",
+     "published": "2026-11-01",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/8878373002"
+    },
+    {
+     "title": "Accounts Payable Specialist",
+     "location": "Israel - Tel Aviv",
+     "dept": "Finance",
+     "published": "2026-10-23",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/8905280002"
+    },
+    {
+     "title": "General Application (Israel)",
+     "location": "Israel - Tel Aviv",
+     "dept": "",
+     "published": "2022-08-25",
+     "url": "https://job-boards.greenhouse.io/forter/jobs/6349983002"
+    }
+   ],
+   "hooks": []
+  },
+  {
    "name": "Natural Intelligence",
    "ats": "comeet",
    "jobs": 5,
@@ -10169,7 +10124,7 @@
      "location": "Tel Aviv",
      "dept": "Business",
      "published": "",
-     "url": "https://www.naturalint.com/jobs/co/tel-aviv/43.F61/business-development-manager/all/?thanks=true&position_uid=43.F61"
+     "url": "https://www.naturalint.com/jobs/co/tel-aviv/43.F61/business-development-manager/all/?t=1795602177266"
     },
     {
      "title": "Content Marketing Manager",
@@ -10183,21 +10138,21 @@
      "location": "Tel Aviv",
      "dept": "Technology",
      "published": "",
-     "url": "https://www.naturalint.com/jobs/co/tel-aviv/CA.473/data-ai-engineer/all/"
+     "url": "https://www.naturalint.com/jobs/co/tel-aviv/CA.473/data-ai-engineer/all/?thanks=true&position_uid=CA.473"
     },
     {
      "title": "Marketing Analyst",
      "location": "Tel Aviv",
      "dept": "Analytics",
      "published": "",
-     "url": "https://www.naturalint.com/jobs/co/tel-aviv/9C.37C/marketing-analyst/all/?fbclid=IwVERFWAVzx5BleHRuA2FlbQIxMQBwZG9mAWZkaWQWUS72fiZREfPL8Xe3fewvZDbvwdX5-HNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8Le7CcnYw9mRewVljB8vK2SIV-57oVyb9CitchliMVhxofTO3-0kF1DhA6Kg_aem_8Ac7jF5X6pTIaQQwJG6fAA"
+     "url": "https://www.naturalint.com/jobs/co/tel-aviv/9C.37C/marketing-analyst/all/"
     },
     {
      "title": "Natural Intelligence career opportunity",
      "location": "Tel Aviv",
      "dept": "Other",
      "published": "",
-     "url": "https://www.naturalint.com/jobs/?tblci=Giuli"
+     "url": "https://www.naturalint.com/jobs/?tblci=Gilles+Verdez"
     }
    ],
    "hooks": []
@@ -10396,14 +10351,14 @@
      "location": "Israel",
      "dept": "Engineering.06",
      "published": "",
-     "url": "https://synq.ai/company/careers/90-376/ai-engineer-team-leader"
+     "url": "https://synq.ai/company/careers/90-376/ai-engineer-team-leader?1796308792508"
     },
     {
      "title": "Demand Generation lead- AI Native",
      "location": "Israel",
      "dept": "Marketing.03",
      "published": "",
-     "url": "https://synq.ai/company/careers/14-E64/demand-generation-lead-ai-native"
+     "url": "https://synq.ai/company/careers/14-E64/demand-generation-lead-ai-native?1796308661147"
     },
     {
      "title": "Senior AI Engineer - Agentic Systems",
@@ -10417,7 +10372,7 @@
      "location": "Israel",
      "dept": "Engineering.06",
      "published": "",
-     "url": "https://synq.ai/company/careers/13-F62/senior-backend-engineer?1796309137656#apply"
+     "url": "https://synq.ai/company/careers/13-F62/senior-backend-engineer"
     }
    ],
    "hooks": [
@@ -10610,7 +10565,7 @@
      "location": "Anywhere",
      "dept": "",
      "published": "",
-     "url": "https://cycode.com/careers/"
+     "url": "https://cycode.com/careers/?department=Engineering&department_status=open"
     }
    ],
    "hooks": []
@@ -10621,7 +10576,7 @@
    "jobs": 13,
    "israel": 2,
    "israel_share": 0.15,
-   "new30": 9,
+   "new30": 8,
    "israel_new30": 0,
    "ai": 2,
    "ai_israel": 0,
@@ -10643,7 +10598,7 @@
     ],
     [
      "Customer Success",
-     2
+     1
     ]
    ],
    "cities": [
@@ -10655,7 +10610,7 @@
    "us_pay_roles": 0,
    "us_pay_median_mid": null,
    "top_paid": null,
-   "opened": 1,
+   "opened": 0,
    "closed": 0,
    "latest_israel": [
     {
@@ -10673,9 +10628,7 @@
      "url": "https://orca.security/about/careers/6161068004?gh_jid=6161068004"
     }
    ],
-   "hooks": [
-    "1 roles opened, 0 closed since last snapshot"
-   ]
+   "hooks": []
   },
   {
    "name": "AI21 Labs",
@@ -11110,36 +11063,12 @@
    "hooks": []
   },
   {
-   "name": "NVIDIA",
-   "ats": "workday",
-   "jobs": 2000,
-   "israel": 0,
-   "israel_share": 0.0,
-   "new30": 0,
-   "israel_new30": 0,
-   "ai": 0,
-   "ai_israel": 0,
-   "ai_share_israel": 0,
-   "teams_israel": [],
-   "new_teams": [],
-   "cities": [],
-   "us_pay_roles": 0,
-   "us_pay_median_mid": null,
-   "top_paid": null,
-   "opened": 2000,
-   "closed": 0,
-   "latest_israel": [],
-   "hooks": [
-    "2000 roles opened, 0 closed since last snapshot"
-   ]
-  },
-  {
    "name": "Torq",
    "ats": "greenhouse",
    "jobs": 34,
    "israel": 0,
    "israel_share": 0.0,
-   "new30": 25,
+   "new30": 22,
    "israel_new30": 0,
    "ai": 0,
    "ai_israel": 0,
@@ -11148,7 +11077,7 @@
    "new_teams": [
     [
      "Sales",
-     24
+     21
     ],
     [
      "Marketing",
@@ -11163,7 +11092,7 @@
    "closed": 0,
    "latest_israel": [],
    "hooks": [
-    "Biggest new push: Sales (24 roles posted this month)"
+    "Biggest new push: Sales (21 roles posted this month)"
    ]
   }
  ]
